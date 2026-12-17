@@ -1,0 +1,52 @@
+name: Generate 3D Contribution Graph
+
+on:
+  schedule:
+    # Jalan otomatis tiap hari jam 00:10 UTC (07:10 WIB)
+    - cron: "10 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate 3D contribution SVG
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: |
+            {
+              "type": "normal",
+              "backgroundColor": "#090F1A",
+              "foregroundColor": "#EFECE6",
+              "strongColor": "#60A5FA",
+              "weakColor": "#64748B",
+              "radarColor": "#2DD4BF",
+              "growingAnimation": true,
+              "contribColors": [
+                "#111C2E",
+                "#1E3A5F",
+                "#2563EB",
+                "#3B82F6",
+                "#93C5FD"
+              ]
+            }
+
+      - name: Move SVG to assets/generated
+        run: |
+          mkdir -p assets/generated
+          cp profile-3d-contrib/profile-customize.svg assets/generated/profile-3d.svg
+          rm -rf profile-3d-contrib
+
+      - name: Commit & push 3D graph
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update 3d contribution graph"
+          file_pattern: assets/generated/profile-3d.svg

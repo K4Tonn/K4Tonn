@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" role="img" aria-label="Tech Stack Marquee">
+  <defs>
+    <linearGradient id="mq-fade-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090F1A" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#090F1A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mq-fade-r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090F1A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#090F1A" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="mq-clip">
+      <rect x="8" y="8" width="884" height="38" rx="6"/>
+    </clipPath>
+    <g id="mq-chip-set" transform="translate(16, 14)">
+      <rect x="0" y="0" width="92" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="13" cy="13" r="3" fill="#60A5FA"/><text class="chip-txt" x="23" y="16.5">Next.js</text>
+      <rect x="104" y="0" width="76" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="117" cy="13" r="3" fill="#A5F3A5"/><text class="chip-txt" x="127" y="16.5">Vue.js</text>
+      <rect x="192" y="0" width="76" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="205" cy="13" r="3" fill="#38BDF8"/><text class="chip-txt" x="215" y="16.5">React</text>
+      <rect x="280" y="0" width="106" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="293" cy="13" r="3" fill="#3B82F6"/><text class="chip-txt" x="303" y="16.5">TypeScript</text>
+      <rect x="398" y="0" width="114" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="411" cy="13" r="3" fill="#2DD4BF"/><text class="chip-txt" x="421" y="16.5">Tailwind CSS</text>
+      <rect x="524" y="0" width="88" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="537" cy="13" r="3" fill="#F87171"/><text class="chip-txt" x="547" y="16.5">Laravel</text>
+      <rect x="624" y="0" width="88" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="637" cy="13" r="3" fill="#C4B5FD"/><text class="chip-txt" x="647" y="16.5">Inertia</text>
+      <rect x="724" y="0" width="112" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="737" cy="13" r="3" fill="#EF4444"/><text class="chip-txt" x="747" y="16.5">CodeIgniter</text>
+      <rect x="848" y="0" width="94" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="861" cy="13" r="3" fill="#F472B6"/><text class="chip-txt" x="871" y="16.5">Livewire</text>
+      <rect x="954" y="0" width="70" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="967" cy="13" r="3" fill="#F97316"/><text class="chip-txt" x="977" y="16.5">LAMP</text>
+      <rect x="1036" y="0" width="80" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="1049" cy="13" r="3" fill="#34D399"/><text class="chip-txt" x="1059" y="16.5">MySQL</text>
+      <rect x="1128" y="0" width="108" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="1141" cy="13" r="3" fill="#9CA3AF"/><text class="chip-txt" x="1151" y="16.5">BunsenLabs</text>
+      <rect x="1248" y="0" width="88" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="1261" cy="13" r="3" fill="#93C5FD"/><text class="chip-txt" x="1271" y="16.5">Debian</text>
+      <rect x="1348" y="0" width="88" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="1361" cy="13" r="3" fill="#5EEAD4"/><text class="chip-txt" x="1371" y="16.5">Neovim</text>
+    </g>
+  </defs>
+
+  <style>
+    .chip-txt { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; font-weight: 600; fill: #EFECE6; }
+    .track { animation: mqScroll 28s linear infinite; }
+    @keyframes mqScroll {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1448px); }
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="52" rx="10" fill="#090F1A" stroke="#1E3A5F" stroke-width="1.3"/>
+
+  <g clip-path="url(#mq-clip)">
+    <g class="track">
+      <use href="#mq-chip-set"/>
+      <use href="#mq-chip-set" x="1448"/>
+    </g>
+    <rect x="8" y="8" width="60" height="38" fill="url(#mq-fade-l)"/>
+    <rect x="832" y="8" width="60" height="38" fill="url(#mq-fade-r)"/>
+  </g>
+</svg>

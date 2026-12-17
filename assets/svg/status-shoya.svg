@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" width="400" height="290" role="img" aria-label="Status Card — Quiet Focus">
+  <defs>
+    <radialGradient id="st-glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#1A3C34" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0B1322" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bar-clarity" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+    <linearGradient id="bar-focus" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .hdr {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      fill: #EFECE6;
+      letter-spacing: 2px;
+    }
+    .lbl {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+      font-weight: 600;
+      fill: #93C5FD;
+      letter-spacing: 1px;
+    }
+    .val {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+      fill: #CBD5E1;
+    }
+    .meta {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+      fill: #64748B;
+      letter-spacing: 0.8px;
+    }
+    .fade-x { animation: stPeel 6s ease-in-out infinite alternate; transform-origin: 200px 118px; }
+    .ring-pulse { animation: stPulse 4s ease-in-out infinite alternate; }
+    @keyframes stPeel {
+      0%   { opacity: 0.6; transform: rotate(0deg) scale(1); }
+      100% { opacity: 0.14; transform: rotate(14deg) scale(0.92); }
+    }
+    @keyframes stPulse {
+      0%   { opacity: 0.25; }
+      100% { opacity: 0.65; }
+    }
+  </style>
+
+  
+  <rect x="1" y="1" width="398" height="288" rx="14" fill="#090F1A" stroke="#1E3A5F" stroke-width="1.5" />
+  <rect x="11" y="11" width="378" height="268" rx="9" fill="#0B1322" stroke="#1E3A5F" stroke-width="1" stroke-opacity="0.7" />
+
+  
+  <rect x="24" y="24" width="352" height="30" rx="5" fill="#111C2E" stroke="#2563EB" stroke-opacity="0.55" />
+  <text class="hdr" x="200" y="43" text-anchor="middle">QUIET FOCUS</text>
+
+  
+  <rect x="24" y="64" width="352" height="108" rx="6" fill="#080E18" stroke="#1E3A5F" stroke-width="1" />
+  <rect x="24" y="64" width="352" height="108" rx="6" fill="url(#st-glow)" />
+
+  
+  <circle class="ring-pulse" cx="200" cy="118" r="34" fill="none" stroke="#60A5FA" stroke-width="1" stroke-dasharray="3 4" />
+  <circle cx="200" cy="118" r="20" fill="#0E1D33" stroke="#3B82F6" stroke-width="1.2" />
+  <g class="fade-x">
+    <path d="M192,110 L208,126 M208,110 L192,126" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" />
+  </g>
+  
+  <circle cx="142" cy="96" r="1.8" fill="#93C5FD" opacity="0.7" />
+  <circle cx="262" cy="138" r="2.2" fill="#2DD4BF" opacity="0.65" />
+  <circle cx="248" cy="88" r="1.4" fill="#EFECE6" opacity="0.6" />
+  <circle cx="156" cy="144" r="1.4" fill="#60A5FA" opacity="0.55" />
+
+  
+  <g transform="translate(24, 190)">
+    <text class="lbl" x="0" y="10">CLARITY</text>
+    <text class="val" x="352" y="10" text-anchor="end">100 / 100</text>
+    <rect x="0" y="16" width="352" height="10" rx="4" fill="#111C2E" stroke="#1E3A5F" stroke-width="0.8" />
+    <rect x="2" y="18" width="348" height="6" rx="3" fill="url(#bar-clarity)" />
+
+    <text class="lbl" x="0" y="44" fill="#5EEAD4">FOCUS</text>
+    <text class="val" x="352" y="44" text-anchor="end">94 / 100</text>
+    <rect x="0" y="50" width="352" height="10" rx="4" fill="#111C2E" stroke="#1E3A5F" stroke-width="0.8" />
+    <rect x="2" y="52" width="326" height="6" rx="3" fill="url(#bar-focus)" />
+  </g>
+
+  
+  <text class="meta" x="24" y="268">LVL. 2026</text>
+  <text class="meta" x="376" y="268" text-anchor="end" fill="#60A5FA">BUILDER · BEKASI</text>
+</svg>

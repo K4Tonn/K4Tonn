@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 175" width="430" height="175" role="img" aria-label="Lektura — School Library System">
+  <defs>
+    <radialGradient id="c2-glow" cx="92%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0B1322" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>
+    .tag { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9.5px; font-weight: 600; fill: #5EEAD4; letter-spacing: 1px; }
+    .ttl { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #EFECE6; }
+    .dsc { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 12px; fill: #CBD5E1; }
+    .chip { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9.5px; fill: #94A3B8; }
+    .lnk { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; fill: #5EEAD4; }
+  </style>
+
+  <rect x="1" y="1" width="428" height="173" rx="12" fill="#0B1322" stroke="#1E3A5F" stroke-width="1.3" />
+  <rect x="2" y="2" width="426" height="171" rx="11" fill="url(#c2-glow)" />
+
+  <text class="tag" x="24" y="32">B2B EDU PRODUCT</text>
+  <rect x="336" y="18" width="70" height="20" rx="5" fill="#111C2E" stroke="#2DD4BF" stroke-opacity="0.55" />
+  <text class="tag" x="371" y="31.5" text-anchor="middle">QA OK</text>
+
+  <text class="ttl" x="24" y="64">Lektura</text>
+  <text class="dsc" x="24" y="88">Digital library management platform for schools —</text>
+  <text class="dsc" x="24" y="106">clean catalog CRUD, borrowing logs, and role control.</text>
+
+  <g transform="translate(24, 130)">
+    <rect x="0" y="0" width="66" height="22" rx="5" fill="#111C2E" stroke="#1E3A5F" />
+    <text class="chip" x="33" y="14.5" text-anchor="middle">Laravel</text>
+
+    <rect x="74" y="0" width="70" height="22" rx="5" fill="#111C2E" stroke="#1E3A5F" />
+    <text class="chip" x="109" y="14.5" text-anchor="middle">Livewire</text>
+
+    <text class="lnk" x="382" y="14.5" text-anchor="end">by Tonn Services ↗</text>
+  </g>
+</svg>

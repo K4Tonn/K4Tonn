@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 175" width="430" height="175" role="img" aria-label="Examia — CBT Platform">
+  <defs>
+    <radialGradient id="c3-glow" cx="92%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0B1322" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>
+    .tag { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9.5px; font-weight: 600; fill: #93C5FD; letter-spacing: 1px; }
+    .ttl { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #EFECE6; }
+    .dsc { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 12px; fill: #CBD5E1; }
+    .chip { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9.5px; fill: #94A3B8; }
+    .lnk { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; fill: #93C5FD; }
+  </style>
+
+  <rect x="1" y="1" width="428" height="173" rx="12" fill="#0B1322" stroke="#1E3A5F" stroke-width="1.3" />
+  <rect x="2" y="2" width="426" height="171" rx="11" fill="url(#c3-glow)" />
+
+  <text class="tag" x="24" y="32">B2B EDU PRODUCT</text>
+  <rect x="326" y="18" width="80" height="20" rx="5" fill="#111C2E" stroke="#60A5FA" stroke-opacity="0.55" />
+  <text class="tag" x="366" y="31.5" text-anchor="middle">HARDENED</text>
+
+  <text class="ttl" x="24" y="64">Examia</text>
+  <text class="dsc" x="24" y="88">Computer-Based Testing (CBT) web platform built</text>
+  <text class="dsc" x="24" y="106">for calm, distraction-free exams and safe sessions.</text>
+
+  <g transform="translate(24, 130)">
+    <rect x="0" y="0" width="76" height="22" rx="5" fill="#111C2E" stroke="#1E3A5F" />
+    <text class="chip" x="38" y="14.5" text-anchor="middle">Fullstack</text>
+
+    <rect x="84" y="0" width="66" height="22" rx="5" fill="#111C2E" stroke="#1E3A5F" />
+    <text class="chip" x="117" y="14.5" text-anchor="middle">Security</text>
+
+    <text class="lnk" x="382" y="14.5" text-anchor="end">by Tonn Services ↗</text>
+  </g>
+</svg>

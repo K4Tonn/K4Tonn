@@ -1,0 +1,39 @@
+name: Generate Profile Summary Cards
+
+on:
+  schedule:
+    # Jalan otomatis tiap hari jam 00:20 UTC (07:20 WIB)
+    - cron: "20 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          UTC_OFFSET: 7
+
+      - name: Move tokyonight cards to assets/generated/summary
+        run: |
+          mkdir -p assets/generated/summary
+          cp profile-summary-card-output/tokyonight/0-profile-details.svg assets/generated/summary/profile-details.svg
+          cp profile-summary-card-output/tokyonight/3-stats.svg assets/generated/summary/stats.svg
+          cp profile-summary-card-output/tokyonight/4-productive-time.svg assets/generated/summary/productive-time.svg
+          rm -rf profile-summary-card-output
+
+      - name: Commit & push summary cards
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update profile summary cards"
+          file_pattern: assets/generated/summary/*.svg
