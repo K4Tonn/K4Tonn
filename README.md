@@ -10,7 +10,7 @@
   <a href="https://tonn-tools-beta.vercel.app">
     <img src="https://img.shields.io/badge/Tonn--Tools-Live_App-0F172A?style=for-the-badge&logo=vercel&logoColor=60A5FA&labelColor=111C2E" alt="Tonn-Tools" />
   </a>
-  <a href="mailto:EMAIL_KAMU@DOMAIN.COM">
+  <a href="mailto: katonprasetyo2002@gmail.com">
     <img src="https://img.shields.io/badge/Contact-Email-0F172A?style=for-the-badge&logo=gmail&logoColor=60A5FA&labelColor=111C2E" alt="Email" />
   </a>
 </p>
