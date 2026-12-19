@@ -100,22 +100,17 @@
     }
   </style>
 
-  
   <rect x="1" y="1" width="898" height="398" rx="14" fill="#090F1A" stroke="#1E3A5F" stroke-width="1.5" />
   <rect x="11" y="11" width="878" height="378" rx="9" fill="#0B1322" stroke="#1E3A5F" stroke-width="1" stroke-opacity="0.7" />
 
-  
- <!-- Top Header Strip -->
   <text class="mono-hdr" x="28" y="32">CH.01 // ROOM :: DESK.SCENE</text>
   <text class="mono-meta" x="857" y="32" text-anchor="end">ONLINE · THINKPAD T440 + ASUS X441NA</text>
   <circle class="live-pulse" cx="869" cy="28.5" r="3.2" fill="#34D399" />
   <line x1="12" y1="44" x2="888" y2="44" stroke="#1E3A5F" stroke-width="1" />
-  
+
   <g clip-path="url(#desk-stage-clip)">
-    
     <rect x="13" y="45" width="874" height="222" fill="url(#desk-wall)" />
 
-    
     <g stroke="#16243B" stroke-width="1" opacity="0.45">
       <line x1="115" y1="45" x2="115" y2="266" />
       <line x1="215" y1="45" x2="215" y2="266" />
@@ -123,15 +118,11 @@
       <line x1="778" y1="45" x2="778" y2="266" />
     </g>
 
-    
-    
     <rect x="234" y="58" width="418" height="178" rx="4" fill="#172438" stroke="#284063" stroke-width="1.5" />
 
-    
     <g clip-path="url(#desk-win-clip)">
       <rect x="242" y="66" width="402" height="164" fill="url(#desk-win-sky)" />
 
-      
       <circle cx="280" cy="88" r="1.2" fill="#EFECE6" opacity="0.7" />
       <circle cx="348" cy="79" r="1.4" fill="#93C5FD" opacity="0.75" />
       <circle cx="496" cy="84" r="1.2" fill="#EFECE6" opacity="0.65" />
@@ -142,21 +133,17 @@
       <circle class="win-bokeh-a" cx="534" cy="116" r="16" fill="#3B82F6" />
       <circle class="win-bokeh-b" cx="602" cy="100" r="9" fill="#2DD4BF" />
 
-      
       <circle cx="574" cy="88" r="9" fill="#EFECE6" opacity="0.88" />
       <circle cx="578" cy="85" r="8.5" fill="#0B1C34" />
 
-      
       <g transform="translate(476, 108)">
         <g class="win-peel">
-          <path d="M-5,-5 L5,5 M5,-5 L-5,5" stroke="#93C5FD" stroke-width="1.3" stroke-linecap="round" fill="none" />
+          <path d="M-5,-5 L5,5 M5,-5 L-5,5" stroke="#EF4444" stroke-width="1.3" stroke-linecap="round" fill="none" />
         </g>
       </g>
 
-      
       <path d="M242,188 Q310,164 380,174 T520,166 T644,172 L644,196 L242,196 Z" fill="#0C1E26" />
 
-      
       <rect x="242" y="196" width="402" height="36" fill="#09172B" />
       <g stroke-linecap="round" opacity="0.45">
         <line x1="286" y1="206" x2="328" y2="206" stroke="#60A5FA" stroke-width="1.2" />
@@ -165,7 +152,6 @@
         <line x1="342" y1="220" x2="384" y2="220" stroke="#2DD4BF" stroke-width="1" />
       </g>
 
-      
       <line x1="242" y1="184" x2="644" y2="184" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.5" />
       <rect x="242" y="193" width="402" height="5" fill="#07101E" />
       <g stroke="#29486E" stroke-width="1.2">
@@ -179,58 +165,47 @@
         <line x1="568" y1="184" x2="568" y2="194" />
         <line x1="610" y1="184" x2="610" y2="194" />
       </g>
-      
-      <circle cx="316" cy="181" r="1.8" fill="#FDE68A" />
-      <circle cx="442" cy="181" r="1.8" fill="#FDE68A" />
-      <circle cx="568" cy="181" r="1.8" fill="#FDE68A" />
 
-      
       <rect x="441" y="66" width="5" height="164" fill="#172438" />
     </g>
 
-    
     <rect x="224" y="234" width="438" height="8" rx="2" fill="#1E2F47" stroke="#2D4669" stroke-width="1" />
 
-    
     <polygon points="242,242 644,242 710,346 180,346" fill="#60A5FA" opacity="0.035" />
 
-    
     <g transform="translate(52, 74)">
-      
       <rect x="0" y="0" width="106" height="118" rx="4" fill="#162338" stroke="#294366" stroke-width="1.2" />
-      
       <rect x="0" y="0" width="106" height="22" rx="4" fill="#1E3A5F" />
       <circle cx="24" cy="11" r="2.2" fill="#94A3B8" />
       <circle cx="82" cy="11" r="2.2" fill="#94A3B8" />
-      <text class="code-tiny" x="53" y="13.5" fill="#EFECE6" text-anchor="middle">DEC · DAYS</text>
+      <text class="code-tiny" x="53" y="13.5" fill="#EFECE6" text-anchor="middle">APR · DAYS</text>
 
-      
       <rect x="7" y="28" width="92" height="82" rx="2" fill="#CBD5E1" opacity="0.9" />
 
-      
-      <g stroke="#475569" stroke-width="1.1" stroke-linecap="round" opacity="0.7">
-        
+      <g stroke="#EF4444" stroke-width="1.1" stroke-linecap="round" opacity="0.9">
         <path d="M16,38 L22,44 M22,38 L16,44" />
         <path d="M33,38 L39,44 M39,38 L33,44" />
         <path d="M50,38 L56,44 M56,38 L50,44" />
         <path d="M67,38 L73,44 M73,38 L67,44" />
         <path d="M84,38 L90,44 M90,38 L84,44" />
-        
         <path d="M16,56 L22,62 M22,56 L16,62" />
         <path d="M33,56 L39,62 M39,56 L33,62" />
         <path d="M50,56 L56,62 M56,56 L50,62" />
         <path d="M67,56 L73,62 M73,56 L67,62" />
         <path d="M84,56 L90,62 M90,56 L84,62" />
-        
         <path d="M16,74 L22,80 M22,74 L16,80" />
         <path d="M33,74 L39,80 M39,74 L33,80" />
       </g>
-      
-      <circle cx="53" cy="77" r="5.5" fill="none" stroke="#2563EB" stroke-width="1.8" />
-      
+
+      <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="5.5" fill="#475569" text-anchor="middle">
+      </g>
+
+      <path d="M7,85 L28,82 L47,85 L63,81 L80,84 L99,81 L99,110 L7,110 Z" fill="#D8D2C5" />
+      <path d="M7,85 L20,88 L30,84 L41,89 L52,85 L63,88 L74,83 L85,87 L99,82" fill="none" stroke="#94A3B8" stroke-width="1" />
+      <path d="M7,85 L18,83 L28,86 L38,83 L48,87 L58,83 L68,86 L78,82 L88,85 L99,81 L99,88 L88,91 L78,88 L68,92 L58,89 L48,92 L38,88 L28,91 L18,87 L7,90 Z" fill="#F1F5F9" />
+      <path d="M7,85 L19,88 L29,84 L40,89 L51,85 L62,88 L73,83 L84,87 L99,82" fill="none" stroke="#64748B" stroke-width="1.1" stroke-linecap="round" />
+      <path d="M77,83 L93,80 L99,82 L99,86 L86,88 Z" fill="#EFECE6" opacity="0.9" />
       <g fill="#64748B" opacity="0.65">
-        <circle cx="70" cy="77" r="1.5" />
-        <circle cx="87" cy="77" r="1.5" />
         <circle cx="19" cy="95" r="1.5" />
         <circle cx="36" cy="95" r="1.5" />
         <circle cx="53" cy="95" r="1.5" />
@@ -239,65 +214,47 @@
       </g>
     </g>
 
-    
     <g transform="translate(172, 134) rotate(-5)">
       <path d="M0,0 L34,0 L34,26 L26,34 L0,34 Z" fill="#D8D2C5" opacity="0.88" />
-      
       <path d="M26,34 L26,26 L34,26 Z" fill="#94A3B8" />
-      <path class="sticky-x" d="M10,10 L22,22 M22,10 L10,22" stroke="#1E3A5F" stroke-width="1.8" stroke-linecap="round" fill="none" />
+      <path class="sticky-x" d="M10,10 L22,22 M22,10 L10,22" stroke="#EF4444" stroke-width="1.8" stroke-linecap="round" fill="none" />
     </g>
 
-    
     <g>
-      
       <rect x="688" y="148" width="160" height="7" rx="2" fill="#1D2B42" stroke="#2D4466" stroke-width="1" />
-      
       <rect x="702" y="108" width="10" height="40" rx="1" fill="#1E3A5F" stroke="#334155" stroke-width="0.8" />
       <rect x="713" y="110" width="10" height="38" rx="1" fill="#1A3C34" stroke="#2E574D" stroke-width="0.8" />
       <rect x="724" y="106" width="11" height="42" rx="1" fill="#2A3950" stroke="#475569" stroke-width="0.8" />
       <rect x="738" y="112" width="10" height="36" rx="1" fill="#334155" transform="rotate(8 743 130)" />
 
-      
       <g transform="translate(792, 114)">
         <rect x="0" y="0" width="42" height="34" rx="5" fill="#111827" stroke="#3B82F6" stroke-opacity="0.7" stroke-width="1.2" />
-        
         <rect x="5" y="5" width="32" height="19" rx="2" fill="#050911" stroke="#1E3A5F" stroke-width="0.8" />
-        
         <g class="buddy-blink" fill="#38BDF8">
           <rect x="12" y="11" width="5" height="6" rx="2" />
           <rect x="25" y="11" width="5" height="6" rx="2" />
         </g>
-        
         <circle cx="21" cy="29" r="2.2" fill="#64748B" />
       </g>
     </g>
 
-    
     <rect x="13" y="266" width="874" height="80" fill="url(#desk-wood)" />
     <line x1="13" y1="266" x2="887" y2="266" stroke="#294366" stroke-width="1.4" />
 
-    
     <rect x="148" y="276" width="590" height="62" rx="7" fill="#0C1422" stroke="#1E3A5F" stroke-opacity="0.75" stroke-width="1" />
 
-    
     <ellipse cx="320" cy="292" rx="135" ry="32" fill="url(#desk-t440-glow)" />
     <ellipse cx="606" cy="292" rx="110" ry="28" fill="url(#desk-asus-glow)" />
 
-    
     <g>
-      
       <rect x="206" y="156" width="228" height="134" rx="5" fill="#141922" stroke="#334155" stroke-width="1.4" />
-      
       <rect x="214" y="164" width="212" height="116" rx="2" fill="#090E17" />
-      
       <circle cx="426" cy="285" r="1.5" fill="#E11D48" />
 
-      
       <rect x="214" y="164" width="212" height="12" fill="#132036" />
       <text class="code-tiny" x="219" y="172.5" fill="#60A5FA">[0] nvim  [1] git</text>
       <text class="code-tiny" x="421" y="172.5" fill="#94A3B8" text-anchor="end">debian13</text>
 
-      
       <rect x="214" y="176" width="52" height="92" fill="#0B111D" />
       <line x1="266" y1="176" x2="266" y2="268" stroke="#1E293B" stroke-width="0.8" />
       <text class="code-tiny" x="219" y="187" fill="#60A5FA">▾ tonn/</text>
@@ -306,65 +263,46 @@
       <text class="code-tiny" x="223" y="220" fill="#EFECE6">hero.svg</text>
       <text class="code-tiny" x="223" y="231" fill="#64748B">desk.svg</text>
 
-      
       <g>
         <rect x="274" y="184" width="38" height="3.5" rx="1.5" fill="#60A5FA" />
         <rect x="317" y="184" width="52" height="3.5" rx="1.5" fill="#EFECE6" opacity="0.85" />
-
         <rect x="282" y="195" width="26" height="3.5" rx="1.5" fill="#C4B5FD" />
         <rect x="313" y="195" width="70" height="3.5" rx="1.5" fill="#34D399" opacity="0.85" />
-
         <rect x="282" y="206" width="44" height="3.5" rx="1.5" fill="#93C5FD" opacity="0.85" />
         <rect x="331" y="206" width="34" height="3.5" rx="1.5" fill="#94A3B8" opacity="0.7" />
-
         <rect x="282" y="217" width="60" height="3.5" rx="1.5" fill="#60A5FA" opacity="0.75" />
         <rect x="347" y="217" width="46" height="3.5" rx="1.5" fill="#FDE68A" opacity="0.75" />
-
         <rect x="274" y="228" width="28" height="3.5" rx="1.5" fill="#C4B5FD" opacity="0.85" />
         <rect x="307" y="228" width="56" height="3.5" rx="1.5" fill="#EFECE6" opacity="0.75" />
-
         <rect x="282" y="239" width="42" height="3.5" rx="1.5" fill="#34D399" opacity="0.8" />
-        
         <rect class="cursor-blink" x="328" y="237" width="5" height="8" fill="#60A5FA" />
       </g>
 
-      
       <rect x="214" y="268" width="212" height="12" fill="#1E3A5F" />
       <rect x="214" y="268" width="38" height="12" fill="#3B82F6" />
       <text class="code-tiny" x="219" y="276.5" fill="#090F1A" font-weight="700">NORMAL</text>
       <text class="code-tiny" x="258" y="276.5" fill="#EFECE6">README.md · utf-8</text>
       <text class="code-tiny" x="421" y="276.5" fill="#93C5FD" text-anchor="end">T440</text>
 
-      
       <polygon points="196,290 444,290 462,326 178,326" fill="#191F2B" stroke="#334155" stroke-width="1.3" />
-      
       <polygon points="210,295 430,295 438,312 202,312" fill="#0F141D" />
-      
       <g stroke="#242E3F" stroke-width="1.2">
         <line x1="212" y1="299" x2="428" y2="299" />
         <line x1="209" y1="304" x2="431" y2="304" />
         <line x1="206" y1="309" x2="434" y2="309" />
       </g>
-      
       <circle cx="320" cy="304" r="3.2" fill="#E11D48" />
       <circle cx="319.2" cy="303.2" r="0.9" fill="#FDA4AF" />
-      
       <rect x="292" y="315" width="56" height="8" rx="1.5" fill="#121822" stroke="#2B3648" stroke-width="0.8" />
     </g>
 
-    
     <g>
-      
       <rect x="514" y="176" width="184" height="114" rx="5" fill="#1A2230" stroke="#3B4B63" stroke-width="1.3" />
-      
       <rect x="521" y="183" width="170" height="98" rx="2" fill="#081018" />
-
-      
       <rect x="521" y="183" width="170" height="11" fill="#12242E" />
       <text class="code-tiny" x="526" y="191" fill="#2DD4BF">bunsenlabs :: debug</text>
       <circle class="live-pulse" cx="684" cy="188.5" r="2" fill="#34D399" />
 
-      
       <text class="code-tiny" x="527" y="206" fill="#94A3B8">$ serve --host 0.0.0.0</text>
       <text class="code-tiny" x="527" y="218" fill="#60A5FA">▸ local demo :8000</text>
       <text class="code-tiny" x="527" y="231" fill="#34D399">GET /lektura   200 OK</text>
@@ -373,7 +311,6 @@
       <text class="code-tiny" x="527" y="268" fill="#CBD5E1">▸ listening</text>
       <rect class="cursor-blink" x="577" y="262.5" width="4.5" height="6.5" fill="#2DD4BF" />
 
-      
       <polygon points="505,290 707,290 721,324 491,324" fill="#202A3A" stroke="#3B4B63" stroke-width="1.2" />
       <polygon points="517,295 695,295 702,311 510,311" fill="#121925" />
       <g stroke="#29364A" stroke-width="1.1">
@@ -384,50 +321,35 @@
       <rect x="583" y="314" width="46" height="7" rx="1.5" fill="#151D2B" stroke="#2D3C52" stroke-width="0.8" />
     </g>
 
-    
     <g transform="translate(46, 286)">
-      
       <rect x="0" y="6" width="84" height="36" rx="3" fill="#1A3C34" stroke="#2F6155" stroke-width="1" />
-      
       <rect x="4" y="2" width="76" height="34" rx="2" fill="#D8D2C5" />
-      
       <g stroke="#94A3B8" stroke-width="0.8" opacity="0.8">
         <line x1="12" y1="10" x2="68" y2="10" />
         <line x1="12" y1="16" x2="62" y2="16" />
         <line x1="12" y1="22" x2="68" y2="22" />
         <line x1="12" y1="28" x2="48" y2="28" />
       </g>
-      
       <path d="M68,2 L68,42 L71,38 L74,42 L74,2 Z" fill="#3B82F6" />
-      
       <line x1="20" y1="38" x2="78" y2="8" stroke="#0F172A" stroke-width="3" stroke-linecap="round" />
       <line x1="20" y1="38" x2="78" y2="8" stroke="#60A5FA" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="10 40" />
     </g>
 
-    
-    
     <g transform="translate(756, 280)">
-      
       <path class="steam-1" d="M12,-4 Q8,-12 13,-20" fill="none" stroke="#93C5FD" stroke-width="1.4" stroke-linecap="round" />
       <path class="steam-2" d="M22,-6 Q26,-14 21,-22" fill="none" stroke="#CBD5E1" stroke-width="1.3" stroke-linecap="round" />
-      
       <path d="M32,8 Q42,8 42,17 Q42,26 32,26" fill="none" stroke="#334155" stroke-width="3" />
-      
       <rect x="2" y="2" width="32" height="32" rx="4" fill="#1E293B" stroke="#3B4F6B" stroke-width="1.2" />
       <ellipse cx="18" cy="4" rx="14" ry="3" fill="#0F172A" />
     </g>
 
-    
     <g transform="translate(808, 304)">
-      
       <path d="M6,10 C12,-4 38,-6 44,8 C48,18 28,28 16,22 C6,17 24,8 34,12" fill="none" stroke="#64748B" stroke-width="1.4" stroke-linecap="round" />
-      
       <ellipse cx="6" cy="11" rx="4.5" ry="3.2" fill="#1E3A5F" stroke="#60A5FA" stroke-width="1" />
       <ellipse cx="35" cy="13" rx="4.5" ry="3.2" fill="#1E3A5F" stroke="#60A5FA" stroke-width="1" />
     </g>
   </g>
 
-  
   <line x1="12" y1="346" x2="888" y2="346" stroke="#1E3A5F" stroke-width="1" />
   <text class="caption-text" x="28" y="372">
     <tspan class="cursor-blink" fill="#60A5FA">▸</tspan>
