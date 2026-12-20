@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090F1A" />
+      <stop offset=".52" stop-color="#0D1627" />
+      <stop offset="1" stop-color="#0B1926" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A98BFF" />
+      <stop offset="1" stop-color="#6C5CE7" />
+    </linearGradient>
+    <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5DE1CE" />
+      <stop offset="1" stop-color="#38BDAE" />
+    </linearGradient>
+    <radialGradient id="accentGlow" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#5142A8" stop-opacity=".19" />
+      <stop offset="1" stop-color="#5142A8" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      * { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="338" height="198" rx="12" fill="url(#background)" stroke="#26344A" stroke-width="1" />
+  <rect x="2" y="2" width="336" height="196" rx="11" fill="url(#accentGlow)" />
+  <circle cx="21" cy="24" r="3" fill="#5DE1CE" />
+  <text x="31" y="29" fill="#F1F5FF" font-size="16" font-weight="600">Commits</text>
+  <text x="31" y="46" fill="#8190A8" font-size="9">Activity by hour</text>
+
+  <rect x="248" y="15" width="72" height="21" rx="10.5" fill="#17253A" stroke="#2C3C55" />
+  <circle cx="260" cy="25.5" r="2.5" fill="#5DE1CE" />
+  <text x="267" y="29" fill="#B9C7DC" font-size="9">UTC +7.00</text>
+
+  <g stroke="#26364B" stroke-width="1" opacity=".72">
+    <line x1="43" y1="68" x2="320" y2="68" />
+    <line x1="43" y1="84" x2="320" y2="84" />
+    <line x1="43" y1="100" x2="320" y2="100" />
+    <line x1="43" y1="116" x2="320" y2="116" />
+    <line x1="43" y1="132" x2="320" y2="132" />
+    <line x1="43" y1="148" x2="320" y2="148" />
+  </g>
+
+  <g fill="#73829A" font-size="8" text-anchor="end">
+    {{Y_AXIS_LABELS}}
+  </g>
+
+  <g>
+    {{HOURLY_BARS}}
+  </g>
+
+  <g fill="#8593AA" font-size="8" text-anchor="middle">
+    <text x="48" y="164">0</text>
+    <text x="115.5" y="164">6</text>
+    <text x="183" y="164">12</text>
+    <text x="250.5" y="164">18</text>
+    <text x="306.7" y="164">23</text>
+  </g>
+  <line x1="18" y1="174" x2="322" y2="174" stroke="#26364B" stroke-width="1" opacity=".8" />
+  <circle cx="22" cy="186" r="3" fill="#5DE1CE" />
+  <text x="31" y="189" fill="#8190A8" font-size="8">Commits per hour</text>
+  <text x="320" y="189" fill="#8190A8" font-size="8" text-anchor="end">Last 100 commits</text>
+</svg>

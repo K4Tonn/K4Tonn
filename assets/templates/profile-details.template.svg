@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="200" viewBox="0 0 700 200" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">K4Tonn — GitHub profile</title>
+  <desc id="svg-desc">GitHub profile for Katon Prasetyo, showing contributions, public repositories, join date, and a contribution chart.</desc>
+  <defs>
+    <linearGradient id="panel-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090F1A" />
+      <stop offset=".5" stop-color="#0D1627" />
+      <stop offset="1" stop-color="#0B1926" />
+    </linearGradient>
+    <linearGradient id="area-gradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".38" />
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="line-gradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdae" />
+      <stop offset="1" stop-color="#a78bfa" />
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <style>
+      * { font-family: 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; }
+      .panel { fill: url(#panel-gradient); stroke: #30344f; stroke-width: 1; }
+      .eyebrow { fill: #60A5FA; font-size: 9px; font-weight: 700; letter-spacing: 1.4px; }
+      .name { fill: #f1f2ff; font-size: 20px; font-weight: 700; }
+      .handle { fill: #9298b5; font-size: 11px; }
+      .stat-card { fill: #1d2036; stroke: #2b2f49; transition: fill .2s ease, stroke .2s ease, transform .2s ease; }
+      .stat:hover .stat-card { fill: #282944; stroke: #a78bfa; transform: translateX(3px); }
+      .stat-value { fill: #f2f3ff; font-size: 13px; font-weight: 700; }
+      .stat-label { fill: #a4a9c2; font-size: 10px; }
+      .chart-title { fill: #e8eaff; font-size: 12px; font-weight: 600; }
+      .chart-subtitle { fill: #858ba8; font-size: 9px; }
+      .grid { stroke: #343852; stroke-width: 1; stroke-dasharray: 2 5; }
+      .axis-label { fill: #777e9e; font-size: 8px; }
+      .area { fill: url(#area-gradient); }
+      .trend { fill: none; stroke: url(#line-gradient); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke-width .2s ease; }
+      .chart:hover .trend { stroke-width: 3.5; filter: url(#glow); }
+      .point { fill: #d7c9ff; stroke: #0D1627; stroke-width: 2; opacity: 0; transition: opacity .2s ease; }
+      .chart:hover .point { opacity: 1; }
+      .badge { fill: #272341; stroke: #514477; }
+      .badge-text { fill: #c9b9ff; font-size: 9px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect class="panel" x="1" y="1" width="698" height="198" rx="12" />
+  <circle cx="328" cy="18" r="70" fill="#6653a8" opacity=".06" />
+  <path d="M344 20V180" stroke="#30344f" stroke-width="1" />
+
+  <text class="eyebrow" x="24" y="22">GITHUB PROFILE</text>
+  <text class="name" x="24" y="47">K4Tonn</text>
+  <text class="handle" x="24" y="63">Katon Prasetyo · Open-source enthusiast</text>
+
+  <g class="stat" tabindex="0" role="group" aria-label="{{TOTAL_CONTRIBUTIONS}} contributions on GitHub">
+    <title>{{TOTAL_CONTRIBUTIONS}} Contributions on GitHub</title>
+    <rect class="stat-card" x="22" y="73" width="298" height="28" rx="7" />
+    <circle cx="39" cy="87" r="9" fill="#253c49" />
+    <path d="M35 87h8M39 83v8" stroke="#53d6c5" stroke-width="1.5" stroke-linecap="round" />
+    <text class="stat-value" x="56" y="91">{{TOTAL_CONTRIBUTIONS}}</text>
+    <text class="stat-label" x="{{CONTRIB_LABEL_X}}" y="91">contributions on GitHub</text>
+  </g>
+
+  <g class="stat" tabindex="0" role="group" aria-label="{{PUBLIC_REPOS}} public repositories">
+    <title>{{PUBLIC_REPOS}} Public Repos</title>
+    <rect class="stat-card" x="22" y="107" width="298" height="28" rx="7" />
+    <circle cx="39" cy="121" r="9" fill="#352c4c" />
+    <path d="M36 117.5h6l1.5 1.5v6h-9v-7.5zM36 120h7.5" fill="none" stroke="#c4a1ff" stroke-width="1.2" stroke-linejoin="round" />
+    <text class="stat-value" x="56" y="125">{{PUBLIC_REPOS}}</text>
+    <text class="stat-label" x="{{REPOS_LABEL_X}}" y="125">public repositories</text>
+  </g>
+
+  <g class="stat" tabindex="0" role="group" aria-label="Joined GitHub {{ACCOUNT_AGE}} ago">
+    <title>Joined GitHub {{ACCOUNT_AGE}} ago</title>
+    <rect class="stat-card" x="22" y="141" width="298" height="28" rx="7" />
+    <circle cx="39" cy="155" r="9" fill="#40372b" />
+    <circle cx="39" cy="155" r="5.2" fill="none" stroke="#ffc878" stroke-width="1.2" />
+    <path d="M39 151.5v3.8l2.5 1.4" fill="none" stroke="#ffc878" stroke-width="1.2" stroke-linecap="round" />
+    <text class="stat-value" x="56" y="159">{{ACCOUNT_AGE}}</text>
+    <text class="stat-label" x="{{AGE_LABEL_X}}" y="159">on GitHub</text>
+  </g>
+
+  <g class="chart" tabindex="0" role="group" aria-label="Contribution activity over the last year">
+    <title>Contribution activity in the last year — hover to explore the chart</title>
+    <text class="chart-title" x="365" y="25">Contribution activity</text>
+    <text class="chart-subtitle" x="365" y="40">Your coding year at a glance</text>
+    <rect class="badge" x="{{BADGE_X}}" y="14" width="{{BADGE_W}}" height="22" rx="11" />
+    <circle cx="{{BADGE_DOT_X}}" cy="25" r="3" fill="#53d6c5" />
+    <text class="badge-text" x="{{BADGE_TEXT_X}}" y="28">{{TOTAL_CONTRIBUTIONS}} TOTAL</text>
+
+    <g>
+      <path class="grid" d="M382 62H672M382 85H672M382 108H672M382 131H672" />
+      {{CHART_Y_LABELS}}
+    </g>
+
+    <path class="area" d="{{ACTIVITY_AREA_PATH}}" />
+    <path class="trend" d="{{ACTIVITY_LINE_PATH}}" />
+    <g class="point">
+      {{ACTIVITY_POINTS}}
+    </g>
+
+    {{CHART_X_LABELS}}
+    <text class="chart-subtitle" x="382" y="174">Less</text>
+    <rect x="412" y="166" width="9" height="9" rx="2" fill="#253846" />
+    <rect x="425" y="166" width="9" height="9" rx="2" fill="#315c66" />
+    <rect x="438" y="166" width="9" height="9" rx="2" fill="#398e91" />
+    <rect x="451" y="166" width="9" height="9" rx="2" fill="#53d6c5" />
+    <text class="chart-subtitle" x="468" y="174">More</text>
+    <text class="chart-subtitle" x="590" y="174">Hover to explore ↗</text>
+  </g>
+</svg>
