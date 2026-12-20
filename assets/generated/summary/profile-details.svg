@@ -3,21 +3,21 @@
   <desc id="svg-desc">GitHub profile for Katon Prasetyo, showing contributions, public repositories, join date, and a contribution chart.</desc>
   <defs>
     <linearGradient id="panel-gradient" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#090F1A"/>
-      <stop offset=".5" stop-color="#0D1627"/>
-      <stop offset="1" stop-color="#0B1926"/>
+      <stop offset="0" stop-color="#090F1A" />
+      <stop offset=".5" stop-color="#0D1627" />
+      <stop offset="1" stop-color="#0B1926" />
     </linearGradient>
     <linearGradient id="area-gradient" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#a78bfa" stop-opacity=".38"/>
-      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".38" />
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="line-gradient" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38bdae"/>
-      <stop offset="1" stop-color="#a78bfa"/>
+      <stop offset="0" stop-color="#38bdae" />
+      <stop offset="1" stop-color="#a78bfa" />
     </linearGradient>
     <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
     </filter>
     <style>
       * { font-family: 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; }
@@ -43,79 +43,80 @@
     </style>
   </defs>
 
-  <rect class="panel" x="1" y="1" width="698" height="198" rx="12"/>
-  <circle cx="328" cy="18" r="70" fill="#6653a8" opacity=".06"/>
-  <path d="M344 20V180" stroke="#30344f" stroke-width="1"/>
+  <rect class="panel" x="1" y="1" width="698" height="198" rx="12" />
+  <circle cx="328" cy="18" r="70" fill="#6653a8" opacity=".06" />
+  <path d="M344 20V180" stroke="#30344f" stroke-width="1" />
 
   <text class="eyebrow" x="24" y="22">GITHUB PROFILE</text>
   <text class="name" x="24" y="47">K4Tonn</text>
   <text class="handle" x="24" y="63">Katon Prasetyo · Open-source enthusiast</text>
 
-  <g class="stat" tabindex="0" role="group" aria-label="71 contributions on GitHub">
-    <title>71 Contributions on GitHub</title>
-    <rect class="stat-card" x="22" y="73" width="298" height="28" rx="7"/>
-    <circle cx="39" cy="87" r="9" fill="#253c49"/>
-    <path d="M35 87h8M39 83v8" stroke="#53d6c5" stroke-width="1.5" stroke-linecap="round"/>
-    <text class="stat-value" x="56" y="91">71</text>
+  <g class="stat" tabindex="0" role="group" aria-label="27 contributions on GitHub">
+    <title>27 Contributions on GitHub</title>
+    <rect class="stat-card" x="22" y="73" width="298" height="28" rx="7" />
+    <circle cx="39" cy="87" r="9" fill="#253c49" />
+    <path d="M35 87h8M39 83v8" stroke="#53d6c5" stroke-width="1.5" stroke-linecap="round" />
+    <text class="stat-value" x="56" y="91">27</text>
     <text class="stat-label" x="78" y="91">contributions on GitHub</text>
   </g>
 
   <g class="stat" tabindex="0" role="group" aria-label="10 public repositories">
     <title>10 Public Repos</title>
-    <rect class="stat-card" x="22" y="107" width="298" height="28" rx="7"/>
-    <circle cx="39" cy="121" r="9" fill="#352c4c"/>
-    <path d="M36 117.5h6l1.5 1.5v6h-9v-7.5zM36 120h7.5" fill="none" stroke="#c4a1ff" stroke-width="1.2" stroke-linejoin="round"/>
+    <rect class="stat-card" x="22" y="107" width="298" height="28" rx="7" />
+    <circle cx="39" cy="121" r="9" fill="#352c4c" />
+    <path d="M36 117.5h6l1.5 1.5v6h-9v-7.5zM36 120h7.5" fill="none" stroke="#c4a1ff" stroke-width="1.2" stroke-linejoin="round" />
     <text class="stat-value" x="56" y="125">10</text>
     <text class="stat-label" x="78" y="125">public repositories</text>
   </g>
 
-  <g class="stat" tabindex="0" role="group" aria-label="Joined GitHub 2 years ago">
-    <title>Joined GitHub 2 years ago</title>
-    <rect class="stat-card" x="22" y="141" width="298" height="28" rx="7"/>
-    <circle cx="39" cy="155" r="9" fill="#40372b"/>
-    <circle cx="39" cy="155" r="5.2" fill="none" stroke="#ffc878" stroke-width="1.2"/>
-    <path d="M39 151.5v3.8l2.5 1.4" fill="none" stroke="#ffc878" stroke-width="1.2" stroke-linecap="round"/>
-    <text class="stat-value" x="56" y="159">2 years</text>
-    <text class="stat-label" x="104" y="159">on GitHub</text>
+  <g class="stat" tabindex="0" role="group" aria-label="Joined GitHub 3 years ago">
+    <title>Joined GitHub 3 years ago</title>
+    <rect class="stat-card" x="22" y="141" width="298" height="28" rx="7" />
+    <circle cx="39" cy="155" r="9" fill="#40372b" />
+    <circle cx="39" cy="155" r="5.2" fill="none" stroke="#ffc878" stroke-width="1.2" />
+    <path d="M39 151.5v3.8l2.5 1.4" fill="none" stroke="#ffc878" stroke-width="1.2" stroke-linecap="round" />
+    <text class="stat-value" x="56" y="159">3 years</text>
+    <text class="stat-label" x="109" y="159">on GitHub</text>
   </g>
 
   <g class="chart" tabindex="0" role="group" aria-label="Contribution activity over the last year">
     <title>Contribution activity in the last year — hover to explore the chart</title>
     <text class="chart-title" x="365" y="25">Contribution activity</text>
     <text class="chart-subtitle" x="365" y="40">Your coding year at a glance</text>
-    <rect class="badge" x="607" y="14" width="66" height="22" rx="11"/>
-    <circle cx="619" cy="25" r="3" fill="#53d6c5"/>
-    <text class="badge-text" x="627" y="28">71 TOTAL</text>
+    <rect class="badge" x="598.6" y="14" width="74.4" height="22" rx="11" />
+    <circle cx="610.6" cy="25" r="3" fill="#53d6c5" />
+    <text class="badge-text" x="618.6" y="28">27 TOTAL</text>
 
     <g>
-      <path class="grid" d="M382 62H672M382 85H672M382 108H672M382 131H672"/>
-      <text class="axis-label" x="365" y="65">12</text>
-      <text class="axis-label" x="369" y="88">8</text>
-      <text class="axis-label" x="369" y="111">4</text>
-      <text class="axis-label" x="369" y="134">0</text>
+      <path class="grid" d="M382 62H672M382 85H672M382 108H672M382 131H672" />
+      <text class="axis-label" x="369" y="65" text-anchor="end">27</text>
+      <text class="axis-label" x="369" y="88" text-anchor="end">18</text>
+      <text class="axis-label" x="369" y="111" text-anchor="end">9</text>
+      <text class="axis-label" x="369" y="134" text-anchor="end">0</text>
     </g>
 
-    <path class="area" d="M382 128 C394 124 400 117 406 119 S426 128 432 116 S450 101 456 105 S474 119 480 110 S498 91 504 96 S522 108 528 97 S546 75 552 81 S570 98 576 87 S594 68 600 74 S618 93 624 80 S642 55 648 62 S664 75 672 66 L672 132 L382 132 Z"/>
-    <path class="trend" d="M382 128 C394 124 400 117 406 119 S426 128 432 116 S450 101 456 105 S474 119 480 110 S498 91 504 96 S522 108 528 97 S546 75 552 81 S570 98 576 87 S594 68 600 74 S618 93 624 80 S642 55 648 62 S664 75 672 66"/>
+    <path class="area" d="M382.0 131.0 C395.2 131.0 395.2 131.0 408.4 131.0 C421.5 131.0 421.5 131.0 434.7 131.0 C447.9 131.0 447.9 131.0 461.1 131.0 C474.3 131.0 474.3 131.0 487.5 131.0 C500.6 131.0 500.6 131.0 513.8 131.0 C527.0 131.0 527.0 131.0 540.2 131.0 C553.4 131.0 553.4 131.0 566.5 131.0 C579.7 131.0 579.7 131.0 592.9 131.0 C606.1 131.0 606.1 131.0 619.3 131.0 C632.5 131.0 632.5 131.0 645.6 131.0 C658.8 131.0 658.8 62.0 672.0 62.0 L672.0 132.0 L382.0 132.0 Z" />
+    <path class="trend" d="M382.0 131.0 C395.2 131.0 395.2 131.0 408.4 131.0 C421.5 131.0 421.5 131.0 434.7 131.0 C447.9 131.0 447.9 131.0 461.1 131.0 C474.3 131.0 474.3 131.0 487.5 131.0 C500.6 131.0 500.6 131.0 513.8 131.0 C527.0 131.0 527.0 131.0 540.2 131.0 C553.4 131.0 553.4 131.0 566.5 131.0 C579.7 131.0 579.7 131.0 592.9 131.0 C606.1 131.0 606.1 131.0 619.3 131.0 C632.5 131.0 632.5 131.0 645.6 131.0 C658.8 131.0 658.8 62.0 672.0 62.0" />
     <g class="point">
-      <circle cx="432" cy="116" r="3"/>
-      <circle cx="480" cy="110" r="3"/>
-      <circle cx="528" cy="97" r="3"/>
-      <circle cx="576" cy="87" r="3"/>
-      <circle cx="624" cy="80" r="3"/>
-      <circle cx="672" cy="66" r="3"/>
+      <circle cx="382.0" cy="131.0" r="3"/>
+      <circle cx="434.7" cy="131.0" r="3"/>
+      <circle cx="487.5" cy="131.0" r="3"/>
+      <circle cx="540.2" cy="131.0" r="3"/>
+      <circle cx="592.9" cy="131.0" r="3"/>
+      <circle cx="645.6" cy="131.0" r="3"/>
+      <circle cx="672.0" cy="62.0" r="3"/>
     </g>
 
-    <text class="axis-label" x="382" y="151">DEC</text>
-    <text class="axis-label" x="451" y="151">MAR</text>
-    <text class="axis-label" x="523" y="151">JUN</text>
-    <text class="axis-label" x="595" y="151">SEP</text>
-    <text class="axis-label" x="651" y="151">DEC</text>
+    <text class="axis-label" x="382.0" y="151" text-anchor="middle">JAN</text>
+    <text class="axis-label" x="461.1" y="151" text-anchor="middle">APR</text>
+    <text class="axis-label" x="540.2" y="151" text-anchor="middle">JUL</text>
+    <text class="axis-label" x="619.3" y="151" text-anchor="middle">OCT</text>
+    <text class="axis-label" x="672.0" y="151" text-anchor="middle">DEC</text>
     <text class="chart-subtitle" x="382" y="174">Less</text>
-    <rect x="412" y="166" width="9" height="9" rx="2" fill="#253846"/>
-    <rect x="425" y="166" width="9" height="9" rx="2" fill="#315c66"/>
-    <rect x="438" y="166" width="9" height="9" rx="2" fill="#398e91"/>
-    <rect x="451" y="166" width="9" height="9" rx="2" fill="#53d6c5"/>
+    <rect x="412" y="166" width="9" height="9" rx="2" fill="#253846" />
+    <rect x="425" y="166" width="9" height="9" rx="2" fill="#315c66" />
+    <rect x="438" y="166" width="9" height="9" rx="2" fill="#398e91" />
+    <rect x="451" y="166" width="9" height="9" rx="2" fill="#53d6c5" />
     <text class="chart-subtitle" x="468" y="174">More</text>
     <text class="chart-subtitle" x="590" y="174">Hover to explore ↗</text>
   </g>

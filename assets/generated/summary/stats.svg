@@ -1,65 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200">
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#090F1A"/>
-      <stop offset=".55" stop-color="#0D1627"/>
-      <stop offset="1" stop-color="#0B1926"/>
+      <stop offset="0" stop-color="#090F1A" />
+      <stop offset=".55" stop-color="#0D1627" />
+      <stop offset="1" stop-color="#0B1926" />
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#BF91F3"/>
-      <stop offset="1" stop-color="#38BDAE"/>
+      <stop stop-color="#BF91F3" />
+      <stop offset="1" stop-color="#38BDAE" />
     </linearGradient>
     <linearGradient id="iconGlow" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#BF91F3" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#38BDAE" stop-opacity=".08"/>
+      <stop stop-color="#BF91F3" stop-opacity=".2" />
+      <stop offset="1" stop-color="#38BDAE" stop-opacity=".08" />
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="338" height="198" rx="12" fill="url(#background)" stroke="#26354A" stroke-width="1.2"/>
-  <circle cx="310" cy="21" r="38" fill="#38BDAE" opacity=".035"/>
-  <circle cx="327" cy="9" r="23" fill="#BF91F3" opacity=".045"/>
-  <rect x="22" y="19" width="4" height="25" rx="2" fill="url(#accent)"/>
+  <rect x="1" y="1" width="338" height="198" rx="12" fill="url(#background)" stroke="#26354A" stroke-width="1.2" />
+  <circle cx="310" cy="21" r="38" fill="#38BDAE" opacity=".035" />
+  <circle cx="327" cy="9" r="23" fill="#BF91F3" opacity=".045" />
+  <rect x="22" y="19" width="4" height="25" rx="2" fill="url(#accent)" />
   <text x="37" y="34" fill="#F1F5FC" font-size="21" font-weight="700">Stats</text>
   <text x="38" y="49" fill="#7D91AA" font-size="9.5" letter-spacing=".7">GITHUB ACTIVITY OVERVIEW</text>
   <g transform="translate(274 16)" fill="#BF91F3" opacity=".9">
-    <path d="M16 0C7.16 0 0 7.16 0 16c0 7.07 4.58 13.06 10.94 15.18.8.14 1.1-.34 1.1-.76 0-.38-.02-1.64-.02-2.98-4.02.74-5.06-.98-5.38-1.88-.18-.46-.96-1.88-1.64-2.26-.56-.3-1.36-1.04-.02-1.06 1.26-.02 2.16 1.16 2.46 1.64 1.44 2.42 3.74 1.74 4.66 1.32.14-1.04.56-1.74 1.02-2.14-3.56-.4-7.28-1.78-7.28-7.9 0-1.74.62-3.18 1.64-4.3-.16-.4-.72-2.04.16-4.24 0 0 1.34-.42 4.4 1.64 1.28-.36 2.64-.54 4-.54s2.72.18 4 .54c3.06-2.08 4.4-1.64 4.4-1.64.88 2.2.32 3.84.16 4.24 1.02 1.12 1.64 2.54 1.64 4.3 0 6.14-3.74 7.5-7.3 7.9.58.5 1.08 1.46 1.08 2.96 0 2.14-.02 3.86-.02 4.4 0 .42.3.92 1.1.76A16.03 16.03 0 0032 16C32 7.16 24.84 0 16 0z"/>
+    <path d="M16 0C7.16 0 0 7.16 0 16c0 7.07 4.58 13.06 10.94 15.18.8.14 1.1-.34 1.1-.76 0-.38-.02-1.64-.02-2.98-4.02.74-5.06-.98-5.38-1.88-.18-.46-.96-1.88-1.64-2.26-.56-.3-1.36-1.04-.02-1.06 1.26-.02 2.16 1.16 2.46 1.64 1.44 2.42 3.74 1.74 4.66 1.32.14-1.04.56-1.74 1.02-2.14-3.56-.4-7.28-1.78-7.28-7.9 0-1.74.62-3.18 1.64-4.3-.16-.4-.72-2.04.16-4.24 0 0 1.34-.42 4.4 1.64 1.28-.36 2.64-.54 4-.54s2.72.18 4 .54c3.06-2.08 4.4-1.64 4.4-1.64.88 2.2.32 3.84.16 4.24 1.02 1.12 1.64 2.54 1.64 4.3 0 6.14-3.74 7.5-7.3 7.9.58.5 1.08 1.46 1.08 2.96 0 2.14-.02 3.86-.02 4.4 0 .42.3.92 1.1.76A16.03 16.03 0 0032 16C32 7.16 24.84 0 16 0z" />
   </g>
-  <rect x="22" y="58" width="296" height="1" fill="#26354A" opacity=".8"/>
-  <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif">
+  <rect x="22" y="58" width="296" height="1" fill="#26354A" opacity=".8" />
+  <g font-family="&#39;Segoe UI&#39;, Ubuntu, &#39;Helvetica Neue&#39;, sans-serif">
     <g>
-      <rect x="20" y="64" width="300" height="23" rx="6" fill="#FFFFFF" opacity=".025"/>
-      <circle cx="32" cy="75.5" r="8" fill="url(#iconGlow)"/>
-      <path d="m32 69.8 1.75 3.55 3.92.57-2.84 2.77.67 3.91L32 78.75l-3.5 1.85.67-3.91-2.84-2.77 3.92-.57z" fill="#BF91F3"/>
+      <rect x="20" y="64" width="300" height="23" rx="6" fill="#FFFFFF" opacity=".025" />
+      <circle cx="32" cy="75.5" r="8" fill="url(#iconGlow)" />
+      <path d="m32 69.8 1.75 3.55 3.92.57-2.84 2.77.67 3.91L32 78.75l-3.5 1.85.67-3.91-2.84-2.77 3.92-.57z" fill="#BF91F3" />
       <text x="49" y="79.5" fill="#A9B8CB" font-size="12.5">Total Stars</text>
       <text x="300" y="79.5" text-anchor="end" fill="#E6F2F5" font-size="13" font-weight="700">9</text>
     </g>
     <g>
-      <circle cx="32" cy="99.5" r="8" fill="url(#iconGlow)"/>
-      <path d="M28 97h8a2 2 0 0 1 0 4h-8a2 2 0 0 1 0-4zm4-2v8m-2-4h4" fill="none" stroke="#38BDAE" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="32" cy="99.5" r="8" fill="url(#iconGlow)" />
+      <path d="M28 97h8a2 2 0 0 1 0 4h-8a2 2 0 0 1 0-4zm4-2v8m-2-4h4" fill="none" stroke="#38BDAE" stroke-width="1.4" stroke-linecap="round" />
       <text x="49" y="103.5" fill="#A9B8CB" font-size="12.5">Total Commits</text>
-      <text x="300" y="103.5" text-anchor="end" fill="#E6F2F5" font-size="13" font-weight="700">60</text>
+      <text x="300" y="103.5" text-anchor="end" fill="#E6F2F5" font-size="13" font-weight="700">26</text>
     </g>
     <g>
-      <circle cx="32" cy="123.5" r="8" fill="url(#iconGlow)"/>
-      <path d="M29 121h6a2 2 0 0 1 0 4h-6a2 2 0 0 1 0-4zm1-2v2m4 4v2" fill="none" stroke="#BF91F3" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="32" cy="123.5" r="8" fill="url(#iconGlow)" />
+      <path d="M29 121h6a2 2 0 0 1 0 4h-6a2 2 0 0 1 0-4zm1-2v2m4 4v2" fill="none" stroke="#BF91F3" stroke-width="1.4" stroke-linecap="round" />
       <text x="49" y="127.5" fill="#A9B8CB" font-size="12.5">Total PRs</text>
       <text x="300" y="127.5" text-anchor="end" fill="#E6F2F5" font-size="13" font-weight="700">0</text>
     </g>
     <g>
-      <circle cx="32" cy="147.5" r="8" fill="url(#iconGlow)"/>
-      <circle cx="32" cy="147.5" r="4.2" fill="none" stroke="#38BDAE" stroke-width="1.3"/>
-      <circle cx="32" cy="147.5" r="1" fill="#38BDAE"/>
+      <circle cx="32" cy="147.5" r="8" fill="url(#iconGlow)" />
+      <circle cx="32" cy="147.5" r="4.2" fill="none" stroke="#38BDAE" stroke-width="1.3" />
+      <circle cx="32" cy="147.5" r="1" fill="#38BDAE" />
       <text x="49" y="151.5" fill="#A9B8CB" font-size="12.5">Total Issues</text>
       <text x="300" y="151.5" text-anchor="end" fill="#E6F2F5" font-size="13" font-weight="700">0</text>
     </g>
     <g>
-      <rect x="20" y="160" width="300" height="23" rx="6" fill="#FFFFFF" opacity=".025"/>
-      <circle cx="32" cy="171.5" r="8" fill="url(#iconGlow)"/>
-      <path d="M29 166.5h6l1 1v9h-8v-9z" fill="none" stroke="#38BDAE" stroke-width="1.3" stroke-linejoin="round"/>
-      <path d="M30.5 170h4m-4 2.5h4" stroke="#38BDAE" stroke-width="1.1" stroke-linecap="round"/>
+      <rect x="20" y="160" width="300" height="23" rx="6" fill="#FFFFFF" opacity=".025" />
+      <circle cx="32" cy="171.5" r="8" fill="url(#iconGlow)" />
+      <path d="M29 166.5h6l1 1v9h-8v-9z" fill="none" stroke="#38BDAE" stroke-width="1.3" stroke-linejoin="round" />
+      <path d="M30.5 170h4m-4 2.5h4" stroke="#38BDAE" stroke-width="1.1" stroke-linecap="round" />
       <text x="49" y="175.5" fill="#A9B8CB" font-size="12.5">Contributed to</text>
-      <text x="300" y="175.5" text-anchor="end" fill="#E6F2F5" font-size="13" font-weight="700">1</text>
+      <text x="300" y="175.5" text-anchor="end" fill="#E6F2F5" font-size="13" font-weight="700">0</text>
     </g>
   </g>
-  <rect x="22" y="190" width="296" height="2" rx="1" fill="#1C2C3D"/>
-  <rect x="22" y="190" width="74" height="2" rx="1" fill="url(#accent)"/>
+  <rect x="22" y="190" width="296" height="2" rx="1" fill="#1C2C3D" />
+  <rect x="22" y="190" width="74" height="2" rx="1" fill="url(#accent)" />
 </svg>
