@@ -2,7 +2,6 @@ name: Generate 3D Contribution Graph
 
 on:
   schedule:
-    # Jalan otomatis tiap hari jam 00:10 UTC (07:10 WIB)
     - cron: "10 0 * * *"
   workflow_dispatch:
 
@@ -21,28 +20,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-          SETTING_JSON: |
-            {
-              "type": "normal",
-              "backgroundColor": "#090F1A",
-              "foregroundColor": "#EFECE6",
-              "strongColor": "#60A5FA",
-              "weakColor": "#64748B",
-              "radarColor": "#2DD4BF",
-              "growingAnimation": true,
-              "contribColors": [
-                "#111C2E",
-                "#1E3A5F",
-                "#2563EB",
-                "#3B82F6",
-                "#93C5FD"
-              ]
-            }
 
       - name: Move SVG to assets/generated
         run: |
           mkdir -p assets/generated
-          cp profile-3d-contrib/profile-customize.svg assets/generated/profile-3d.svg
+          ls -la profile-3d-contrib/
+          cp profile-3d-contrib/profile-night-rainbow.svg assets/generated/profile-3d.svg
           rm -rf profile-3d-contrib
 
       - name: Commit & push 3D graph
