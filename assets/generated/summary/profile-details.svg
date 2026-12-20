@@ -3,8 +3,9 @@
   <desc id="svg-desc">GitHub profile for Katon Prasetyo, showing contributions, public repositories, join date, and a contribution chart.</desc>
   <defs>
     <linearGradient id="panel-gradient" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#171a2d"/>
-      <stop offset="1" stop-color="#111426"/>
+      <stop offset="0" stop-color="#090F1A"/>
+      <stop offset=".5" stop-color="#0D1627"/>
+      <stop offset="1" stop-color="#0B1926"/>
     </linearGradient>
     <linearGradient id="area-gradient" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#a78bfa" stop-opacity=".38"/>
@@ -21,7 +22,7 @@
     <style>
       * { font-family: 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; }
       .panel { fill: url(#panel-gradient); stroke: #30344f; stroke-width: 1; }
-      .eyebrow { fill: #a78bfa; font-size: 9px; font-weight: 700; letter-spacing: 1.4px; }
+      .eyebrow { fill: #60A5FA; font-size: 9px; font-weight: 700; letter-spacing: 1.4px; }
       .name { fill: #f1f2ff; font-size: 20px; font-weight: 700; }
       .handle { fill: #9298b5; font-size: 11px; }
       .stat-card { fill: #1d2036; stroke: #2b2f49; transition: fill .2s ease, stroke .2s ease, transform .2s ease; }
@@ -35,7 +36,7 @@
       .area { fill: url(#area-gradient); }
       .trend { fill: none; stroke: url(#line-gradient); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke-width .2s ease; }
       .chart:hover .trend { stroke-width: 3.5; filter: url(#glow); }
-      .point { fill: #d7c9ff; stroke: #171a2d; stroke-width: 2; opacity: 0; transition: opacity .2s ease; }
+      .point { fill: #d7c9ff; stroke: #0D1627; stroke-width: 2; opacity: 0; transition: opacity .2s ease; }
       .chart:hover .point { opacity: 1; }
       .badge { fill: #272341; stroke: #514477; }
       .badge-text { fill: #c9b9ff; font-size: 9px; font-weight: 700; }
