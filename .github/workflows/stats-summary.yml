@@ -1,10 +1,15 @@
-name: Generate Profile Summary Cards
+name: Update Custom Summary Cards
 
 on:
   schedule:
     # Jalan otomatis tiap hari jam 00:20 UTC (07:20 WIB)
     - cron: "20 0 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - "assets/templates/*.svg"
+      - "scripts/update_summary_cards.py"
+      - ".github/workflows/stats-summary.yml"
 
 permissions:
   contents: write
@@ -16,24 +21,19 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate summary cards
-        uses: vn7n24fzkq/github-profile-summary-cards@release
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Render custom summary SVGs from templates
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
-          UTC_OFFSET: 7
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/update_summary_cards.py
 
-      - name: Move tokyonight cards to assets/generated/summary
-        run: |
-          mkdir -p assets/generated/summary
-          cp profile-summary-card-output/tokyonight/0-profile-details.svg assets/generated/summary/profile-details.svg
-          cp profile-summary-card-output/tokyonight/3-stats.svg assets/generated/summary/stats.svg
-          cp profile-summary-card-output/tokyonight/4-productive-time.svg assets/generated/summary/productive-time.svg
-          rm -rf profile-summary-card-output
-
-      - name: Commit & push summary cards
+      - name: Commit & push generated cards
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: update profile summary cards"
+          commit_message: "chore: update custom summary cards"
           file_pattern: assets/generated/summary/*.svg
