@@ -36,7 +36,7 @@
       <circle cx="32" cy="99.5" r="8" fill="url(#iconGlow)" />
       <path d="M28 97h8a2 2 0 0 1 0 4h-8a2 2 0 0 1 0-4zm4-2v8m-2-4h4" fill="none" stroke="#38BDAE" stroke-width="1.4" stroke-linecap="round" />
       <text x="49" y="103.5" fill="#A9B8CB" font-size="12.5">Total Commits</text>
-      <text x="300" y="103.5" text-anchor="end" fill="#E6F2F5" font-size="13" font-weight="700">29</text>
+      <text x="300" y="103.5" text-anchor="end" fill="#E6F2F5" font-size="13" font-weight="700">32</text>
     </g>
     <g>
       <circle cx="32" cy="123.5" r="8" fill="url(#iconGlow)" />
