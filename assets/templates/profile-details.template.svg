@@ -49,7 +49,7 @@
 
   <text class="eyebrow" x="24" y="22">GITHUB PROFILE</text>
   <text class="name" x="24" y="47">K4Tonn</text>
-  <text class="handle" x="24" y="63">Katon Prasetyo · Open-source enthusiast</text>
+  <text class="handle" x="24" y="63">Katon Prasetyo · Independent IT Technician</text>
 
   <g class="stat" tabindex="0" role="group" aria-label="{{TOTAL_CONTRIBUTIONS}} contributions on GitHub">
     <title>{{TOTAL_CONTRIBUTIONS}} Contributions on GitHub</title>
