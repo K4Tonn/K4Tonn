@@ -49,14 +49,14 @@
 
   <text class="eyebrow" x="24" y="22">GITHUB PROFILE</text>
   <text class="name" x="24" y="47">K4Tonn</text>
-  <text class="handle" x="24" y="63">Katon Prasetyo · Open-source enthusiast</text>
+  <text class="handle" x="24" y="63">Katon Prasetyo · Independent IT Technician</text>
 
-  <g class="stat" tabindex="0" role="group" aria-label="33 contributions on GitHub">
-    <title>33 Contributions on GitHub</title>
+  <g class="stat" tabindex="0" role="group" aria-label="35 contributions on GitHub">
+    <title>35 Contributions on GitHub</title>
     <rect class="stat-card" x="22" y="73" width="298" height="28" rx="7" />
     <circle cx="39" cy="87" r="9" fill="#253c49" />
     <path d="M35 87h8M39 83v8" stroke="#53d6c5" stroke-width="1.5" stroke-linecap="round" />
-    <text class="stat-value" x="56" y="91">33</text>
+    <text class="stat-value" x="56" y="91">35</text>
     <text class="stat-label" x="78" y="91">contributions on GitHub</text>
   </g>
 
@@ -85,18 +85,18 @@
     <text class="chart-subtitle" x="365" y="40">Your coding year at a glance</text>
     <rect class="badge" x="598.6" y="14" width="74.4" height="22" rx="11" />
     <circle cx="610.6" cy="25" r="3" fill="#53d6c5" />
-    <text class="badge-text" x="618.6" y="28">33 TOTAL</text>
+    <text class="badge-text" x="618.6" y="28">35 TOTAL</text>
 
     <g>
       <path class="grid" d="M382 62H672M382 85H672M382 108H672M382 131H672" />
-      <text class="axis-label" x="369" y="65" text-anchor="end">33</text>
-      <text class="axis-label" x="369" y="88" text-anchor="end">22</text>
-      <text class="axis-label" x="369" y="111" text-anchor="end">11</text>
+      <text class="axis-label" x="369" y="65" text-anchor="end">36</text>
+      <text class="axis-label" x="369" y="88" text-anchor="end">24</text>
+      <text class="axis-label" x="369" y="111" text-anchor="end">12</text>
       <text class="axis-label" x="369" y="134" text-anchor="end">0</text>
     </g>
 
-    <path class="area" d="M382.0 131.0 C395.2 131.0 395.2 131.0 408.4 131.0 C421.5 131.0 421.5 131.0 434.7 131.0 C447.9 131.0 447.9 131.0 461.1 131.0 C474.3 131.0 474.3 131.0 487.5 131.0 C500.6 131.0 500.6 131.0 513.8 131.0 C527.0 131.0 527.0 131.0 540.2 131.0 C553.4 131.0 553.4 131.0 566.5 131.0 C579.7 131.0 579.7 131.0 592.9 131.0 C606.1 131.0 606.1 131.0 619.3 131.0 C632.5 131.0 632.5 131.0 645.6 131.0 C658.8 131.0 658.8 62.0 672.0 62.0 L672.0 132.0 L382.0 132.0 Z" />
-    <path class="trend" d="M382.0 131.0 C395.2 131.0 395.2 131.0 408.4 131.0 C421.5 131.0 421.5 131.0 434.7 131.0 C447.9 131.0 447.9 131.0 461.1 131.0 C474.3 131.0 474.3 131.0 487.5 131.0 C500.6 131.0 500.6 131.0 513.8 131.0 C527.0 131.0 527.0 131.0 540.2 131.0 C553.4 131.0 553.4 131.0 566.5 131.0 C579.7 131.0 579.7 131.0 592.9 131.0 C606.1 131.0 606.1 131.0 619.3 131.0 C632.5 131.0 632.5 131.0 645.6 131.0 C658.8 131.0 658.8 62.0 672.0 62.0" />
+    <path class="area" d="M382.0 131.0 C395.2 131.0 395.2 131.0 408.4 131.0 C421.5 131.0 421.5 131.0 434.7 131.0 C447.9 131.0 447.9 131.0 461.1 131.0 C474.3 131.0 474.3 131.0 487.5 131.0 C500.6 131.0 500.6 131.0 513.8 131.0 C527.0 131.0 527.0 131.0 540.2 131.0 C553.4 131.0 553.4 131.0 566.5 131.0 C579.7 131.0 579.7 131.0 592.9 131.0 C606.1 131.0 606.1 131.0 619.3 131.0 C632.5 131.0 632.5 131.0 645.6 131.0 C658.8 131.0 658.8 63.9 672.0 63.9 L672.0 132.0 L382.0 132.0 Z" />
+    <path class="trend" d="M382.0 131.0 C395.2 131.0 395.2 131.0 408.4 131.0 C421.5 131.0 421.5 131.0 434.7 131.0 C447.9 131.0 447.9 131.0 461.1 131.0 C474.3 131.0 474.3 131.0 487.5 131.0 C500.6 131.0 500.6 131.0 513.8 131.0 C527.0 131.0 527.0 131.0 540.2 131.0 C553.4 131.0 553.4 131.0 566.5 131.0 C579.7 131.0 579.7 131.0 592.9 131.0 C606.1 131.0 606.1 131.0 619.3 131.0 C632.5 131.0 632.5 131.0 645.6 131.0 C658.8 131.0 658.8 63.9 672.0 63.9" />
     <g class="point">
       <circle cx="382.0" cy="131.0" r="3"/>
       <circle cx="434.7" cy="131.0" r="3"/>
@@ -104,7 +104,7 @@
       <circle cx="540.2" cy="131.0" r="3"/>
       <circle cx="592.9" cy="131.0" r="3"/>
       <circle cx="645.6" cy="131.0" r="3"/>
-      <circle cx="672.0" cy="62.0" r="3"/>
+      <circle cx="672.0" cy="63.9" r="3"/>
     </g>
 
     <text class="axis-label" x="382.0" y="151" text-anchor="middle">JAN</text>
