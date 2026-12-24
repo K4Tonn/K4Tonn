@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 164" width="430" height="164" role="img" aria-label="Chapter 03 — Independent Builder and Tonn Services">
+  <defs>
+    <linearGradient id="ch3-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1524" />
+      <stop offset="100%" stop-color="#08111F" />
+    </linearGradient>
+    <radialGradient id="ch3-glow" cx="88%" cy="55%" r="52%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#08111F" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .badge { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9px; font-weight: 700; fill: #7DD3FC; letter-spacing: 0.6px; }
+    .step  { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9px; font-weight: 700; fill: #64748B; letter-spacing: 0.8px; }
+    .ttl   { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 17.5px; font-weight: 700; fill: #EFECE6; }
+    .dsc   { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 12px; fill: #CBD5E1; }
+    .dsc2  { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 12px; fill: #94A3B8; }
+    .meta  { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9.5px; fill: #38BDF8; }
+    .ring  { transform-box: fill-box; transform-origin: center; animation: ch3Ripple 3.2s ease-out infinite 1.6s; }
+    .wave1 { transform-box: fill-box; transform-origin: center; animation: ch3Wave 4.2s ease-out infinite; }
+    .wave2 { transform-box: fill-box; transform-origin: center; animation: ch3Wave 4.2s ease-out infinite 2.1s; }
+    @keyframes ch3Ripple {
+      0%, 15% { transform: scale(0.7); opacity: 0.75; }
+      65%, 100% { transform: scale(1.85); opacity: 0; }
+    }
+    @keyframes ch3Wave {
+      0%   { transform: scale(0.55); opacity: 0.75; }
+      100% { transform: scale(1.35); opacity: 0; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="428" height="162" rx="12" fill="url(#ch3-bg)" stroke="#1E3A5F" stroke-width="1.3" />
+  <rect x="2" y="2" width="426" height="160" rx="11" fill="url(#ch3-glow)" />
+  <path d="M16,1.5 H414" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" opacity="0.7" />
+
+  
+  <line x1="16" y1="27" x2="414" y2="27" stroke="#1B3048" stroke-width="1.2" stroke-dasharray="3 4" />
+  <circle class="ring" cx="30" cy="27" r="7" fill="none" stroke="#38BDF8" stroke-width="1.4" />
+  <circle cx="30" cy="27" r="6" fill="#090F1A" stroke="#38BDF8" stroke-width="1.6" />
+  <circle cx="30" cy="27" r="2.6" fill="#38BDF8" />
+
+  <rect x="48" y="17" width="108" height="20" rx="5" fill="#0F2233" stroke="#38BDF8" stroke-opacity="0.55" />
+  <text class="badge" x="102" y="30" text-anchor="middle">2026 · PRESENT</text>
+  <text class="step" x="406" y="30" text-anchor="end">CH 03 / 04</text>
+
+  
+  <g transform="translate(362, 92)" fill="none">
+    <circle class="wave1" cx="0" cy="0" r="24" stroke="#38BDF8" stroke-width="1.2" />
+    <circle class="wave2" cx="0" cy="0" r="24" stroke="#60A5FA" stroke-width="1.1" />
+    <circle cx="0" cy="0" r="15" stroke="#1E3A5F" stroke-width="1.1" stroke-dasharray="3 3" />
+    <circle cx="0" cy="0" r="6" fill="#0F2233" stroke="#38BDF8" stroke-width="1.4" />
+    <circle cx="0" cy="0" r="2.5" fill="#7DD3FC" />
+    
+    <line x1="-18" y1="25" x2="18" y2="25" stroke="#38BDF8" stroke-width="1" stroke-linecap="round" opacity="0.45" />
+    <line x1="-10" y1="30" x2="10" y2="30" stroke="#60A5FA" stroke-width="1" stroke-linecap="round" opacity="0.3" />
+  </g>
+
+  
+  <text class="ttl" x="24" y="74">Independent Builder</text>
+  <text class="dsc" x="24" y="98">Turned PJBL into Lektura, built Examia &amp;</text>
+  <text class="dsc2" x="24" y="116">Tonn-Tools while running IT/OS services.</text>
+
+  
+  <line x1="24" y1="134" x2="406" y2="134" stroke="#1E3A5F" stroke-width="0.9" opacity="0.65" />
+  <text class="meta" x="24" y="150">tonnservices.my.id · shipping</text>
+  <text class="step" x="406" y="150" text-anchor="end">NEXT 04 →</text>
+</svg>
