@@ -1,4 +1,18 @@
-## Hi there 👋
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="presentation">
+  <defs>
+    <linearGradient id="div-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A5F" stop-opacity="0" />
+      <stop offset="30%" stop-color="#1E3A5F" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="1" />
+      <stop offset="70%" stop-color="#1E3A5F" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <line x1="20" y1="12" x2="880" y2="12" stroke="url(#div-line)" stroke-width="1.2" />
+  <rect x="445" y="7" width="10" height="10" rx="2" transform="rotate(45 450 12)" fill="#090F1A" stroke="#60A5FA" stroke-width="1.3" />
+  <circle cx="450" cy="12" r="2" fill="#2DD4BF" />
+</svg>## Hi there 👋
 
 <!--
 **K4Tonn/K4Tonn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
