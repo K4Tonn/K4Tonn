@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 164" width="430" height="164" role="img" aria-label="Chapter 01 — Turning Point and Linux">
+  <defs>
+    <linearGradient id="ch1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1524" />
+      <stop offset="100%" stop-color="#080F1B" />
+    </linearGradient>
+    <radialGradient id="ch1-glow" cx="88%" cy="55%" r="52%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#EF4444" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#080F1B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .badge { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9px; font-weight: 700; fill: #93C5FD; letter-spacing: 0.6px; }
+    .step  { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9px; font-weight: 700; fill: #64748B; letter-spacing: 0.8px; }
+    .ttl   { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 17.5px; font-weight: 700; fill: #EFECE6; }
+    .dsc   { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 12px; fill: #CBD5E1; }
+    .dsc2  { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 12px; fill: #94A3B8; }
+    .meta  { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9.5px; fill: #60A5FA; }
+    .ring  { transform-box: fill-box; transform-origin: center; animation: ch1Ripple 3.2s ease-out infinite; }
+    .peel-main { transform-box: fill-box; transform-origin: center; animation: ch1Peel 7.5s ease-in-out infinite; }
+    .peel-sub  { transform-box: fill-box; transform-origin: center; animation: ch1Peel 9s ease-in-out infinite 2s; }
+    @keyframes ch1Ripple {
+      0%, 15% { transform: scale(0.7); opacity: 0.75; }
+      65%, 100% { transform: scale(1.85); opacity: 0; }
+    }
+    @keyframes ch1Peel {
+      0%   { opacity: 0.72; transform: translate(0px, 0px) rotate(0deg); }
+      55%  { opacity: 0.25; transform: translate(6px, 8px) rotate(14deg); }
+      100% { opacity: 0.72; transform: translate(0px, 0px) rotate(0deg); }
+    }
+  </style>
+
+  <rect x="1" y="1" width="428" height="162" rx="12" fill="url(#ch1-bg)" stroke="#1E3A5F" stroke-width="1.3" />
+  <rect x="2" y="2" width="426" height="160" rx="11" fill="url(#ch1-glow)" />
+  <path d="M16,1.5 H414" stroke="#60A5FA" stroke-width="1.6" stroke-linecap="round" opacity="0.7" />
+
+  
+  <line x1="16" y1="27" x2="414" y2="27" stroke="#1B3048" stroke-width="1.2" stroke-dasharray="3 4" />
+  <circle class="ring" cx="30" cy="27" r="7" fill="none" stroke="#60A5FA" stroke-width="1.4" />
+  <circle cx="30" cy="27" r="6" fill="#090F1A" stroke="#60A5FA" stroke-width="1.6" />
+  <circle cx="30" cy="27" r="2.6" fill="#60A5FA" />
+
+  <rect x="48" y="17" width="112" height="20" rx="5" fill="#111F33" stroke="#60A5FA" stroke-opacity="0.55" />
+  <text class="badge" x="104" y="30" text-anchor="middle">2019–2022 · SMP</text>
+  <text class="step" x="406" y="30" text-anchor="end">CH 01 / 04</text>
+
+  
+  <g transform="translate(362, 92)">
+    <circle cx="0" cy="0" r="32" fill="none" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="3 4" opacity="0.7" />
+    
+    <g class="peel-main">
+      <path d="M-19,-19 L19,-19 L19,11 L11,19 L-19,19 Z" fill="#131E30" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.1" />
+      <path d="M11,19 L11,11 L19,11 Z" fill="#1E3A5F" />
+      <path d="M-9,-9 L9,9 M9,-9 L-9,9" stroke="#EF4444" stroke-width="2.2" stroke-linecap="round" opacity="0.82" />
+    </g>
+    
+    <g class="peel-sub" transform="translate(-26, -22)">
+      <path d="M-4.5,-4.5 L4.5,4.5 M4.5,-4.5 L-4.5,4.5" stroke="#93C5FD" stroke-width="1.4" stroke-linecap="round" opacity="0.65" />
+    </g>
+    <g class="peel-sub" transform="translate(26, 20)">
+      <path d="M-3.5,-3.5 L3.5,3.5 M3.5,-3.5 L-3.5,3.5" stroke="#60A5FA" stroke-width="1.2" stroke-linecap="round" opacity="0.5" />
+    </g>
+  </g>
+
+  
+  <text class="ttl" x="24" y="74">Turning Point &amp; Linux</text>
+  <text class="dsc" x="24" y="98">Left old habits behind &amp; turned curiosity</text>
+  <text class="dsc2" x="24" y="116">into self-taught Linux and quiet tinkering.</text>
+
+  
+  <line x1="24" y1="134" x2="406" y2="134" stroke="#1E3A5F" stroke-width="0.9" opacity="0.65" />
+  <text class="meta" x="24" y="150">past the static · self-taught</text>
+  <text class="step" x="406" y="150" text-anchor="end">NEXT 02 →</text>
+</svg>
