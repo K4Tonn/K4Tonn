@@ -98,13 +98,21 @@
       0%, 92%, 100% { opacity: 1; }
       95%, 97% { opacity: 0.12; }
     }
+
+    /* Mobile legibility boost (Desktop tetap 100% tidak berubah) */
+    @media (max-width: 600px) {
+      .mono-hdr { font-size: 15.5px; letter-spacing: 0.8px; }
+      .top-meta { font-size: 13.5px; letter-spacing: 0.3px; }
+      .caption-text { font-size: 19px; }
+      .bottom-meta { display: none; }
+    }
   </style>
 
   <rect x="1" y="1" width="898" height="398" rx="14" fill="#090F1A" stroke="#1E3A5F" stroke-width="1.5" />
   <rect x="11" y="11" width="878" height="378" rx="9" fill="#0B1322" stroke="#1E3A5F" stroke-width="1" stroke-opacity="0.7" />
 
   <text class="mono-hdr" x="28" y="32">CH.01 // ROOM :: DESK.SCENE</text>
-  <text class="mono-meta" x="857" y="32" text-anchor="end">ONLINE · THINKPAD T440 + ASUS X441NA</text>
+  <text class="mono-meta top-meta" x="857" y="32" text-anchor="end">ONLINE · THINKPAD T440 + ASUS X441NA</text>
   <circle class="live-pulse" cx="869" cy="28.5" r="3.2" fill="#34D399" />
   <line x1="12" y1="44" x2="888" y2="44" stroke="#1E3A5F" stroke-width="1" />
 
@@ -195,9 +203,6 @@
         <path d="M84,56 L90,62 M90,56 L84,62" />
         <path d="M16,74 L22,80 M22,74 L16,80" />
         <path d="M33,74 L39,80 M39,74 L33,80" />
-      </g>
-
-      <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="5.5" fill="#475569" text-anchor="middle">
       </g>
 
       <path d="M7,85 L28,82 L47,85 L63,81 L80,84 L99,81 L99,110 L7,110 Z" fill="#D8D2C5" />
@@ -355,5 +360,5 @@
     <tspan class="cursor-blink" fill="#60A5FA">▸</tspan>
     <tspan dx="6">"turning the noise down, shipping what matters..."</tspan>
   </text>
-  <text class="mono-meta" x="872" y="372" text-anchor="end">T440 (CODE) · X441NA (DEBUG)</text>
+  <text class="mono-meta bottom-meta" x="872" y="372" text-anchor="end">T440 (CODE) · X441NA (DEBUG)</text>
 </svg>
