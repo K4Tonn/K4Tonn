@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 164" width="430" height="164" role="img" aria-label="Chapter 02 — SMK Hardware, Lab and PJBL">
+  <defs>
+    <linearGradient id="ch2-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1524" />
+      <stop offset="100%" stop-color="#08121B" />
+    </linearGradient>
+    <radialGradient id="ch2-glow" cx="88%" cy="55%" r="52%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#08121B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .badge { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9px; font-weight: 700; fill: #5EEAD4; letter-spacing: 0.6px; }
+    .step  { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9px; font-weight: 700; fill: #64748B; letter-spacing: 0.8px; }
+    .ttl   { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 17.5px; font-weight: 700; fill: #EFECE6; }
+    .dsc   { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 12px; fill: #CBD5E1; }
+    .dsc2  { font-family: 'Segoe UI', -apple-system, sans-serif; font-size: 12px; fill: #94A3B8; }
+    .meta  { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9.5px; fill: #2DD4BF; }
+    .ring  { transform-box: fill-box; transform-origin: center; animation: ch2Ripple 3.2s ease-out infinite 0.8s; }
+    .blink { animation: ch2Blink 1.3s steps(2, start) infinite; }
+    @keyframes ch2Ripple {
+      0%, 15% { transform: scale(0.7); opacity: 0.75; }
+      65%, 100% { transform: scale(1.85); opacity: 0; }
+    }
+    @keyframes ch2Blink { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.2; } }
+  </style>
+
+  <rect x="1" y="1" width="428" height="162" rx="12" fill="url(#ch2-bg)" stroke="#1E3A5F" stroke-width="1.3" />
+  <rect x="2" y="2" width="426" height="160" rx="11" fill="url(#ch2-glow)" />
+  <path d="M16,1.5 H414" stroke="#2DD4BF" stroke-width="1.6" stroke-linecap="round" opacity="0.7" />
+
+  
+  <line x1="16" y1="27" x2="414" y2="27" stroke="#1B3048" stroke-width="1.2" stroke-dasharray="3 4" />
+  <circle class="ring" cx="30" cy="27" r="7" fill="none" stroke="#2DD4BF" stroke-width="1.4" />
+  <circle cx="30" cy="27" r="6" fill="#090F1A" stroke="#2DD4BF" stroke-width="1.6" />
+  <circle cx="30" cy="27" r="2.6" fill="#2DD4BF" />
+
+  <rect x="48" y="17" width="112" height="20" rx="5" fill="#102224" stroke="#2DD4BF" stroke-opacity="0.55" />
+  <text class="badge" x="104" y="30" text-anchor="middle">2022–2026 · SMK</text>
+  <text class="step" x="406" y="30" text-anchor="end">CH 02 / 04</text>
+
+  
+  <g transform="translate(362, 92)" fill="none">
+    <circle cx="0" cy="0" r="32" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="2 4" opacity="0.65" />
+    
+    <g stroke="#2DD4BF" stroke-width="1.3" stroke-linecap="round" opacity="0.55">
+      <line x1="-10" y1="-22" x2="-10" y2="-16" /><line x1="0" y1="-22" x2="0" y2="-16" /><line x1="10" y1="-22" x2="10" y2="-16" />
+      <line x1="-10" y1="16" x2="-10" y2="22" /><line x1="0" y1="16" x2="0" y2="22" /><line x1="10" y1="16" x2="10" y2="22" />
+      <line x1="-22" y1="-10" x2="-16" y2="-10" /><line x1="-22" y1="0" x2="-16" y2="0" /><line x1="-22" y1="10" x2="-16" y2="10" />
+      <line x1="16" y1="-10" x2="22" y2="-10" /><line x1="16" y1="0" x2="22" y2="0" /><line x1="16" y1="10" x2="22" y2="10" />
+    </g>
+    
+    <rect x="-16" y="-16" width="32" height="32" rx="5" fill="#0E1B28" stroke="#2DD4BF" stroke-width="1.3" stroke-opacity="0.7" />
+    
+    <path d="M-8,-4 L-2,0 L-8,4" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <line class="blink" x1="1" y1="4" x2="8" y2="4" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+
+  
+  <text class="ttl" x="24" y="74">Hardware, Lab &amp; PJBL</text>
+  <text class="dsc" x="24" y="98">Locked in from Grade 11: servers, Arduino,</text>
+  <text class="dsc2" x="24" y="116">laptop SSD mods &amp; internship library PJBL.</text>
+
+  
+  <line x1="24" y1="134" x2="406" y2="134" stroke="#1E3A5F" stroke-width="0.9" opacity="0.65" />
+  <text class="meta" x="24" y="150">smk cibitung 1 · hands-on</text>
+  <text class="step" x="406" y="150" text-anchor="end">NEXT 03 →</text>
+</svg>
