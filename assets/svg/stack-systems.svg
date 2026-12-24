@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 132" width="430" height="132" role="img" aria-label="Tech Stack — Systems and Terminal">
+  <defs>
+    <linearGradient id="ss-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1524" />
+      <stop offset="100%" stop-color="#08111F" />
+    </linearGradient>
+    <radialGradient id="ss-glow" cx="92%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#08111F" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ss-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .hdr  { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.3px; fill: #93C5FD; }
+    .cnt  { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9px; font-weight: 600; fill: #BAE6FD; letter-spacing: 0.6px; }
+    .pill { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; fill: #EFECE6; }
+    .sub  { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9.5px; fill: #94A3B8; }
+    .tag  { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 8.5px; fill: #64748B; letter-spacing: 0.8px; }
+    .dot  { animation: ssPulse 2.8s ease-in-out infinite 1s; }
+    @keyframes ssPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+
+  <rect x="1" y="1" width="428" height="130" rx="12" fill="url(#ss-bg)" stroke="#1E3A5F" stroke-width="1.3" />
+  <rect x="2" y="2" width="426" height="128" rx="11" fill="url(#ss-glow)" />
+  <path d="M16,1.5 H414" stroke="url(#ss-top)" stroke-width="1.6" stroke-linecap="round" />
+
+  
+  <g stroke="#93C5FD" stroke-width="1.1" fill="none" opacity="0.45">
+    <path d="M10,18 L10,10 L18,10" />
+    <path d="M412,122 L420,122 L420,114" />
+  </g>
+
+  
+  <g transform="translate(20, 17)" fill="none" stroke="#93C5FD" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="14" height="14" rx="3" fill="#0F2033" stroke-opacity="0.7" />
+    <path d="M3.5,4.8 L6.2,7 L3.5,9.2" />
+    <line x1="7.5" y1="9.2" x2="10.5" y2="9.2" />
+  </g>
+  <text class="hdr" x="42" y="28">SYSTEMS &amp; TERMINAL</text>
+
+  <rect x="330" y="15" width="80" height="18" rx="9" fill="#0F2033" stroke="#93C5FD" stroke-opacity="0.45" />
+  <circle class="dot" cx="341" cy="24" r="2.3" fill="#93C5FD" />
+  <text class="cnt" x="349" y="27">8 TOOLS</text>
+
+  <line x1="20" y1="40" x2="410" y2="40" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="2 4" opacity="0.8" />
+
+  
+  <g transform="translate(20, 52)">
+    <rect x="0" y="0" width="64" height="26" rx="5" fill="#111C2E" stroke="#243C5E" />
+    <circle cx="9.5" cy="13" r="2.3" fill="#FB7185" />
+    <text class="pill" x="17" y="16.5">Debian</text>
+
+    <rect x="70" y="0" width="88" height="26" rx="5" fill="#111C2E" stroke="#243C5E" />
+    <circle cx="79.5" cy="13" r="2.3" fill="#93C5FD" />
+    <text class="pill" x="87" y="16.5">BunsenLabs</text>
+
+    <rect x="164" y="0" width="64" height="26" rx="5" fill="#111C2E" stroke="#243C5E" />
+    <circle cx="173.5" cy="13" r="2.3" fill="#34D399" />
+    <text class="pill" x="181" y="16.5">Neovim</text>
+
+    <rect x="234" y="0" width="54" height="26" rx="5" fill="#111C2E" stroke="#243C5E" />
+    <circle cx="243.5" cy="13" r="2.3" fill="#2DD4BF" />
+    <text class="pill" x="251" y="16.5">Tmux</text>
+
+    <rect x="294" y="0" width="54" height="26" rx="5" fill="#111C2E" stroke="#243C5E" />
+    <circle cx="303.5" cy="13" r="2.3" fill="#FDE68A" />
+    <text class="pill" x="311" y="16.5">Yazi</text>
+  </g>
+
+  
+  <rect x="20" y="92" width="390" height="24" rx="5" fill="#09101D" stroke="#182B47" />
+  <text class="sub" x="30" y="107.5">+ Git · Bash Scripting · SSH &amp; Linux Admin</text>
+  <text class="tag" x="400" y="107" text-anchor="end">03</text>
+</svg>
