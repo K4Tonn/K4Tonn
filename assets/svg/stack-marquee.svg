@@ -1,51 +1,226 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" role="img" aria-label="Tech Stack Marquee">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 112" width="900" height="112" role="img" aria-label="Tech Stack Dual-Row Marquee">
   <defs>
+    <linearGradient id="mq-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090F1A" />
+      <stop offset="55%" stop-color="#0D1627" />
+      <stop offset="100%" stop-color="#0B1926" />
+    </linearGradient>
+
+    <linearGradient id="mq-top-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A5F" stop-opacity="0" />
+      <stop offset="28%" stop-color="#60A5FA" stop-opacity="0.75" />
+      <stop offset="72%" stop-color="#2DD4BF" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="mq-glow-l" cx="12%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#090F1A" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="mq-glow-r" cx="88%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#090F1A" stop-opacity="0" />
+    </radialGradient>
+
     <linearGradient id="mq-fade-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#090F1A" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#090F1A" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#090F1A" stop-opacity="1" />
+      <stop offset="48%" stop-color="#0A111F" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#0A111F" stop-opacity="0" />
     </linearGradient>
+
     <linearGradient id="mq-fade-r" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#090F1A" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#090F1A" stop-opacity="1"/>
+      <stop offset="0%" stop-color="#0B1826" stop-opacity="0" />
+      <stop offset="52%" stop-color="#0B1826" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#0B1926" stop-opacity="1" />
     </linearGradient>
+
     <clipPath id="mq-clip">
-      <rect x="8" y="8" width="884" height="38" rx="6"/>
+      <rect x="8" y="6" width="884" height="100" rx="8" />
     </clipPath>
-    <g id="mq-chip-set" transform="translate(16, 14)">
-      <rect x="0" y="0" width="92" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="13" cy="13" r="3" fill="#60A5FA"/><text class="chip-txt" x="23" y="16.5">Next.js</text>
-      <rect x="104" y="0" width="76" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="117" cy="13" r="3" fill="#A5F3A5"/><text class="chip-txt" x="127" y="16.5">Vue.js</text>
-      <rect x="192" y="0" width="76" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="205" cy="13" r="3" fill="#38BDF8"/><text class="chip-txt" x="215" y="16.5">React</text>
-      <rect x="280" y="0" width="106" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="293" cy="13" r="3" fill="#3B82F6"/><text class="chip-txt" x="303" y="16.5">TypeScript</text>
-      <rect x="398" y="0" width="114" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="411" cy="13" r="3" fill="#2DD4BF"/><text class="chip-txt" x="421" y="16.5">Tailwind CSS</text>
-      <rect x="524" y="0" width="88" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="537" cy="13" r="3" fill="#F87171"/><text class="chip-txt" x="547" y="16.5">Laravel</text>
-      <rect x="624" y="0" width="88" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="637" cy="13" r="3" fill="#C4B5FD"/><text class="chip-txt" x="647" y="16.5">Inertia</text>
-      <rect x="724" y="0" width="112" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="737" cy="13" r="3" fill="#EF4444"/><text class="chip-txt" x="747" y="16.5">CodeIgniter</text>
-      <rect x="848" y="0" width="94" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="861" cy="13" r="3" fill="#F472B6"/><text class="chip-txt" x="871" y="16.5">Livewire</text>
-      <rect x="954" y="0" width="70" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="967" cy="13" r="3" fill="#F97316"/><text class="chip-txt" x="977" y="16.5">LAMP</text>
-      <rect x="1036" y="0" width="80" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="1049" cy="13" r="3" fill="#34D399"/><text class="chip-txt" x="1059" y="16.5">MySQL</text>
-      <rect x="1128" y="0" width="108" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="1141" cy="13" r="3" fill="#9CA3AF"/><text class="chip-txt" x="1151" y="16.5">BunsenLabs</text>
-      <rect x="1248" y="0" width="88" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="1261" cy="13" r="3" fill="#93C5FD"/><text class="chip-txt" x="1271" y="16.5">Debian</text>
-      <rect x="1348" y="0" width="88" height="26" rx="5" fill="#111C2E" stroke="#1E3A5F"/><circle cx="1361" cy="13" r="3" fill="#5EEAD4"/><text class="chip-txt" x="1371" y="16.5">Neovim</text>
+
+    
+    <g id="mq-row-top">
+      <rect class="pill" x="0" y="0" width="96" height="30" rx="6" />
+      <circle cx="14" cy="15" r="5.5" fill="#60A5FA" opacity="0.18" />
+      <circle cx="14" cy="15" r="2.7" fill="#60A5FA" />
+      <text class="chip-txt" x="26" y="19">Next.js</text>
+
+      <rect class="pill" x="108" y="0" width="90" height="30" rx="6" />
+      <circle cx="122" cy="15" r="5.5" fill="#4ADE80" opacity="0.18" />
+      <circle cx="122" cy="15" r="2.7" fill="#4ADE80" />
+      <text class="chip-txt" x="134" y="19">Vue.js</text>
+
+      <rect class="pill" x="210" y="0" width="84" height="30" rx="6" />
+      <circle cx="224" cy="15" r="5.5" fill="#38BDF8" opacity="0.18" />
+      <circle cx="224" cy="15" r="2.7" fill="#38BDF8" />
+      <text class="chip-txt" x="236" y="19">React</text>
+
+      <rect class="pill" x="306" y="0" width="118" height="30" rx="6" />
+      <circle cx="320" cy="15" r="5.5" fill="#3B82F6" opacity="0.2" />
+      <circle cx="320" cy="15" r="2.7" fill="#60A5FA" />
+      <text class="chip-txt" x="332" y="19">TypeScript</text>
+
+      <rect class="pill" x="436" y="0" width="132" height="30" rx="6" />
+      <circle cx="450" cy="15" r="5.5" fill="#2DD4BF" opacity="0.18" />
+      <circle cx="450" cy="15" r="2.7" fill="#2DD4BF" />
+      <text class="chip-txt" x="462" y="19">Tailwind CSS</text>
+
+      <rect class="pill" x="580" y="0" width="96" height="30" rx="6" />
+      <circle cx="594" cy="15" r="5.5" fill="#F87171" opacity="0.18" />
+      <circle cx="594" cy="15" r="2.7" fill="#F87171" />
+      <text class="chip-txt" x="606" y="19">Laravel</text>
+
+      <rect class="pill" x="688" y="0" width="96" height="30" rx="6" />
+      <circle cx="702" cy="15" r="5.5" fill="#C4B5FD" opacity="0.18" />
+      <circle cx="702" cy="15" r="2.7" fill="#C4B5FD" />
+      <text class="chip-txt" x="714" y="19">Inertia</text>
+
+      <rect class="pill" x="796" y="0" width="124" height="30" rx="6" />
+      <circle cx="810" cy="15" r="5.5" fill="#FB923C" opacity="0.18" />
+      <circle cx="810" cy="15" r="2.7" fill="#FB923C" />
+      <text class="chip-txt" x="822" y="19">CodeIgniter</text>
+
+      <rect class="pill" x="932" y="0" width="104" height="30" rx="6" />
+      <circle cx="946" cy="15" r="5.5" fill="#F472B6" opacity="0.18" />
+      <circle cx="946" cy="15" r="2.7" fill="#F472B6" />
+      <text class="chip-txt" x="958" y="19">Livewire</text>
+    </g>
+
+    
+    <g id="mq-row-bot">
+      <rect class="pill" x="0" y="0" width="90" height="30" rx="6" />
+      <circle cx="14" cy="15" r="5.5" fill="#FB7185" opacity="0.18" />
+      <circle cx="14" cy="15" r="2.7" fill="#FB7185" />
+      <text class="chip-txt" x="26" y="19">Debian</text>
+
+      <rect class="pill" x="102" y="0" width="118" height="30" rx="6" />
+      <circle cx="116" cy="15" r="5.5" fill="#93C5FD" opacity="0.18" />
+      <circle cx="116" cy="15" r="2.7" fill="#93C5FD" />
+      <text class="chip-txt" x="128" y="19">BunsenLabs</text>
+
+      <rect class="pill" x="232" y="0" width="90" height="30" rx="6" />
+      <circle cx="246" cy="15" r="5.5" fill="#34D399" opacity="0.18" />
+      <circle cx="246" cy="15" r="2.7" fill="#34D399" />
+      <text class="chip-txt" x="258" y="19">Neovim</text>
+
+      <rect class="pill" x="334" y="0" width="76" height="30" rx="6" />
+      <circle cx="348" cy="15" r="5.5" fill="#2DD4BF" opacity="0.18" />
+      <circle cx="348" cy="15" r="2.7" fill="#2DD4BF" />
+      <text class="chip-txt" x="360" y="19">Tmux</text>
+
+      <rect class="pill" x="422" y="0" width="76" height="30" rx="6" />
+      <circle cx="436" cy="15" r="5.5" fill="#FDE68A" opacity="0.18" />
+      <circle cx="436" cy="15" r="2.7" fill="#FDE68A" />
+      <text class="chip-txt" x="448" y="19">Yazi</text>
+
+      <rect class="pill" x="510" y="0" width="76" height="30" rx="6" />
+      <circle cx="524" cy="15" r="5.5" fill="#F97316" opacity="0.18" />
+      <circle cx="524" cy="15" r="2.7" fill="#F97316" />
+      <text class="chip-txt" x="536" y="19">LAMP</text>
+
+      <rect class="pill" x="598" y="0" width="84" height="30" rx="6" />
+      <circle cx="612" cy="15" r="5.5" fill="#34D399" opacity="0.18" />
+      <circle cx="612" cy="15" r="2.7" fill="#34D399" />
+      <text class="chip-txt" x="624" y="19">MySQL</text>
+
+      <rect class="pill" x="694" y="0" width="96" height="30" rx="6" />
+      <circle cx="708" cy="15" r="5.5" fill="#5EEAD4" opacity="0.18" />
+      <circle cx="708" cy="15" r="2.7" fill="#5EEAD4" />
+      <text class="chip-txt" x="720" y="19">MariaDB</text>
+
+      <rect class="pill" x="802" y="0" width="104" height="30" rx="6" />
+      <circle cx="816" cy="15" r="5.5" fill="#FB923C" opacity="0.18" />
+      <circle cx="816" cy="15" r="2.7" fill="#FB923C" />
+      <text class="chip-txt" x="828" y="19">CF Pages</text>
+
+      <rect class="pill" x="918" y="0" width="84" height="30" rx="6" />
+      <circle cx="932" cy="15" r="5.5" fill="#38BDF8" opacity="0.18" />
+      <circle cx="932" cy="15" r="2.7" fill="#38BDF8" />
+      <text class="chip-txt" x="944" y="19">ESP32</text>
     </g>
   </defs>
 
   <style>
-    .chip-txt { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; font-weight: 600; fill: #EFECE6; }
-    .track { animation: mqScroll 28s linear infinite; }
-    @keyframes mqScroll {
-      0% { transform: translateX(0px); }
-      100% { transform: translateX(-1448px); }
+    .pill {
+      fill: #101B2D;
+      stroke: #243C5E;
+      stroke-width: 1.1;
+    }
+    .chip-txt {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      fill: #EFECE6;
+    }
+    .track-left  { animation: mqLeft 26s linear infinite; }
+    .track-right { animation: mqRight 30s linear infinite; }
+    .mid-pulse   { animation: mqPulse 3.2s ease-in-out infinite alternate; }
+
+    @keyframes mqLeft {
+      0%   { transform: translateX(0px); }
+      100% { transform: translateX(-1048px); }
+    }
+    @keyframes mqRight {
+      0%   { transform: translateX(-1014px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes mqPulse {
+      0%   { opacity: 0.3; }
+      100% { opacity: 0.9; }
+    }
+
+    /* Mobile legibility boost (Desktop tetap 100% tidak berubah) */
+    @media (max-width: 600px) {
+      .tracks-zoom { transform: scale(1.24); }
     }
   </style>
 
-  <rect x="1" y="1" width="898" height="52" rx="10" fill="#090F1A" stroke="#1E3A5F" stroke-width="1.3"/>
+  
+  <rect x="1" y="1" width="898" height="110" rx="12" fill="url(#mq-bg)" stroke="#1E3A5F" stroke-width="1.4" />
+  <rect x="2" y="2" width="896" height="108" rx="11" fill="url(#mq-glow-l)" />
+  <rect x="2" y="2" width="896" height="108" rx="11" fill="url(#mq-glow-r)" />
+  <line x1="28" y1="1.5" x2="872" y2="1.5" stroke="url(#mq-top-edge)" stroke-width="1.6" stroke-linecap="round" />
 
+  
+  <g stroke="#60A5FA" stroke-width="1.2" fill="none" opacity="0.45">
+    <path d="M10,18 L10,10 L18,10" />
+    <path d="M882,10 L890,10 L890,18" />
+    <path d="M10,94 L10,102 L18,102" />
+    <path d="M882,102 L890,102 L890,94" />
+  </g>
+
+  
   <g clip-path="url(#mq-clip)">
-    <g class="track">
-      <use href="#mq-chip-set"/>
-      <use href="#mq-chip-set" x="1448"/>
+    
+    <line x1="20" y1="56" x2="880" y2="56" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="3 6" opacity="0.6" />
+    <circle class="mid-pulse" cx="450" cy="56" r="2.2" fill="#60A5FA" />
+
+    
+    <g transform="translate(450, 56)">
+      <g class="tracks-zoom">
+        <g transform="translate(-450, -56)">
+          
+          <g transform="translate(0, 18)">
+            <g class="track-left">
+              <use href="#mq-row-top" x="0" />
+              <use href="#mq-row-top" x="1048" />
+            </g>
+          </g>
+
+          
+          <g transform="translate(0, 64)">
+            <g class="track-right">
+              <use href="#mq-row-bot" x="0" />
+              <use href="#mq-row-bot" x="1014" />
+            </g>
+          </g>
+        </g>
+      </g>
     </g>
-    <rect x="8" y="8" width="60" height="38" fill="url(#mq-fade-l)"/>
-    <rect x="832" y="8" width="60" height="38" fill="url(#mq-fade-r)"/>
+
+    
+    <rect x="8" y="6" width="76" height="100" fill="url(#mq-fade-l)" />
+    <rect x="816" y="6" width="76" height="100" fill="url(#mq-fade-r)" />
   </g>
 </svg>
