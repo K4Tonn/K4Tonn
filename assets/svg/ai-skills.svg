@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 206" width="422" height="206" role="img" aria-label="Custom SKILL.md Modules">
+  <style>
+    .hdr { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.2px; fill: #5EEAD4; }
+    .skl { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; fill: #EFECE6; }
+    .tag { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 8.5px; fill: #2DD4BF; }
+    .glow-node { animation: aiBlink 1.2s steps(2, end) infinite; }
+    .skill-dot { filter: drop-shadow(0 0 3px #2DD4BF); }
+    @keyframes aiBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.18; } }
+  </style>
+
+  <rect x="1" y="1" width="420" height="204" rx="14" fill="#090F1A" stroke="#1E3A5F" stroke-width="1.5" />
+  <rect x="10" y="10" width="402" height="186" rx="9" fill="#0B1322" stroke="#1E3A5F" stroke-width="1.1" />
+
+  <text class="hdr" x="28" y="34">▸ CUSTOM SKILL.MD MODULES</text>
+
+  <g transform="translate(28, 50)">
+    <rect x="0" y="0" width="366" height="28" rx="5" fill="#111C2E" stroke="#1E3A5F" />
+    <circle class="glow-node skill-dot" cx="9" cy="14" r="2.8" fill="#2DD4BF" />
+    <text class="skl" x="20" y="18">deep-web-audit</text>
+    <text class="tag" x="354" y="17.5" text-anchor="end">QA &amp; SECURITY</text>
+
+    <rect x="0" y="34" width="366" height="28" rx="5" fill="#111C2E" stroke="#1E3A5F" />
+    <circle class="glow-node skill-dot" cx="9" cy="48" r="2.8" fill="#2DD4BF" style="animation-delay: 0.25s" />
+    <text class="skl" x="20" y="52">seo-architect</text>
+    <text class="tag" x="354" y="51.5" text-anchor="end">TECHNICAL SEO</text>
+
+    <rect x="0" y="68" width="366" height="28" rx="5" fill="#111C2E" stroke="#1E3A5F" />
+    <circle class="glow-node skill-dot" cx="9" cy="82" r="2.8" fill="#2DD4BF" style="animation-delay: 0.5s" />
+    <text class="skl" x="20" y="86">prd-architect</text>
+    <text class="tag" x="354" y="85.5" text-anchor="end">PRODUCT SPEC</text>
+
+    <rect x="0" y="102" width="366" height="28" rx="5" fill="#111C2E" stroke="#1E3A5F" />
+    <circle class="glow-node skill-dot" cx="9" cy="116" r="2.8" fill="#2DD4BF" style="animation-delay: 0.75s" />
+    <text class="skl" x="20" y="120">ui-ux-intent-stitch</text>
+    <text class="tag" x="354" y="119.5" text-anchor="end">DESIGN SYSTEM</text>
+  </g>
+</svg>
