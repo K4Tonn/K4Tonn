@@ -63,7 +63,7 @@
     <rect x="145.45" y="148.0" width="7.5" height="0.0" rx="3" fill="url(#bar)"/>
     <rect x="156.7" y="148.0" width="7.5" height="0.0" rx="3" fill="url(#bar)"/>
     <rect x="167.95" y="132.0" width="7.5" height="16.0" rx="3" fill="url(#bar)"/>
-    <rect x="179.2" y="132.0" width="7.5" height="16.0" rx="3" fill="url(#bar)"/>
+    <rect x="179.2" y="116.0" width="7.5" height="32.0" rx="3" fill="url(#bar)"/>
     <rect x="190.45" y="148.0" width="7.5" height="0.0" rx="3" fill="url(#bar)"/>
     <rect x="201.7" y="148.0" width="7.5" height="0.0" rx="3" fill="url(#bar)"/>
     <rect x="212.95" y="148.0" width="7.5" height="0.0" rx="3" fill="url(#bar)"/>
